@@ -1,0 +1,33 @@
+# ProofOp
+
+``` swift
+public class ProofOp
+```
+
+## Initializers
+
+### `init(type:key:data:)`
+
+``` swift
+public init(type: String, key: Data, data: Data)
+```
+
+## Properties
+
+### `type`
+
+``` swift
+let type: String
+```
+
+### `key`
+
+``` swift
+let key: Data
+```
+
+### `data`
+
+``` swift
+let data: Data
+```
