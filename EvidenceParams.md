@@ -6,22 +6,16 @@ public class EvidenceParams
 
 ## Initializers
 
-### `init(maxAgeNumBlocks:maxAgeDuration:)`
+### `init(maxAge:)`
 
 ``` swift
-public init(maxAgeNumBlocks: Int64, maxAgeDuration: TimeInterval?)
+public init(maxAge: Int64)
 ```
 
 ## Properties
 
-### `maxAgeNumBlocks`
+### `maxAge`
 
 ``` swift
-let maxAgeNumBlocks: Int64
-```
-
-### `maxAgeDuration`
-
-``` swift
-let maxAgeDuration: TimeInterval?
+let maxAge: Int64
 ```
