@@ -15,7 +15,7 @@ public init(_ address: Data, _ power: Int64)
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Types_Validator)
+convenience init(protobuf: Tendermint_Abci_Types_Validator)
 ```
 
 ## Properties

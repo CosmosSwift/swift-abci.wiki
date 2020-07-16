@@ -11,7 +11,6 @@
   - [LastCommitInfo](/LastCommitInfo)
   - [PartSetHeader](/PartSetHeader)
   - [Proof](/Proof)
-  - [ProofOp](/ProofOp)
   - [PubKey](/PubKey)
   - [Query](/Query)
   - [ResponseBase](/ResponseBase)
@@ -39,3 +38,4 @@
   - [ABCIApplication](/ABCIApplication):
     ABCI apps should comply to the following protocol
   - [ABCIServer](/ABCIServer)
+  - [DataConvertible](/DataConvertible)
