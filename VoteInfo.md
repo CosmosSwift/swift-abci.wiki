@@ -15,7 +15,7 @@ public init(_ validator: Validator, _ signedLastBlock: Bool)
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Tendermint_Abci_Types_VoteInfo)
+convenience init(protobuf: Types_VoteInfo)
 ```
 
 ## Properties

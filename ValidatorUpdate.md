@@ -15,7 +15,7 @@ public init(_ pubKey: PubKey, _ power: Int64)
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Tendermint_Abci_Types_ValidatorUpdate)
+convenience init(protobuf: Types_ValidatorUpdate)
 ```
 
 ## Properties

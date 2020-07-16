@@ -14,6 +14,7 @@
   - [NIOABCIServer](/NIOABCIServer)
   - [PartSetHeader](/PartSetHeader)
   - [Proof](/Proof)
+  - [ProofOp](/ProofOp)
   - [PubKey](/PubKey)
   - [Query](/Query)
   - [ResponseBase](/ResponseBase)
