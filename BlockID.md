@@ -15,7 +15,7 @@ public init(_ hash: Data, _ parts: PartSetHeader)
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Tendermint_Abci_Types_BlockID)
+convenience init(protobuf: Types_BlockID)
 ```
 
 ## Properties

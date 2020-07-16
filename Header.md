@@ -6,16 +6,16 @@ public class Header
 
 ## Initializers
 
-### `init(_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`
+### `init(_:_:_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`
 
 ``` swift
-init(_ version: Version, _ chainID: String, _ height: Int64, _ time: Date, _ lastBlockID: BlockID, _ lastCommitHash: Data, _ dataHash: Data, _ validatorsHash: Data, _ nextValidatorsHash: Data, _ consensusHash: Data, _ appHash: Data, _ lastResultsHash: Data, _ evidenceHash: Data, _ proposerAddress: Data)
+init(_ version: Version, _ chainID: String, _ height: Int64, _ time: Date, _ numTxs: Int64, _ totalTxs: Int64, _ lastBlockID: BlockID, _ lastCommitHash: Data, _ dataHash: Data, _ validatorsHash: Data, _ nextValidatorsHash: Data, _ consensusHash: Data, _ appHash: Data, _ lastResultsHash: Data, _ evidenceHash: Data, _ proposerAddress: Data)
 ```
 
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Tendermint_Abci_Types_Header)
+convenience init(protobuf: Types_Header)
 ```
 
 ## Properties
@@ -42,6 +42,18 @@ let height: Int64
 
 ``` swift
 let time: Date
+```
+
+### `numTxs`
+
+``` swift
+let numTxs: Int64
+```
+
+### `totalTxs`
+
+``` swift
+let totalTxs: Int64
 ```
 
 ### `lastBlockID`
