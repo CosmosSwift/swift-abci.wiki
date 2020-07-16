@@ -6,16 +6,34 @@ public class Proof
 
 ## Initializers
 
-### `init(ops:)`
+### `init(total:index:leafHash:aunts:)`
 
 ``` swift
-public init(ops: [ProofOp])
+public init(total: Int64, index: Int64, leafHash: Data, aunts: [Data])
 ```
 
 ## Properties
 
-### `ops`
+### `total`
 
 ``` swift
-let ops: [ProofOp]
+let total: Int64
+```
+
+### `index`
+
+``` swift
+let index: Int64
+```
+
+### `leafHash`
+
+``` swift
+let leafHash: Data
+```
+
+### `aunts`
+
+``` swift
+let aunts: [Data]
 ```

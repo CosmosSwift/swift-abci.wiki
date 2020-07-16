@@ -15,7 +15,7 @@ public init(_ type: String, _ validator: Validator, _ height: Int64, _ time: Dat
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Types_Evidence)
+convenience init(protobuf: Tendermint_Abci_Types_Evidence)
 ```
 
 ## Properties

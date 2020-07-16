@@ -15,7 +15,7 @@ public init(_ block: BlockParams, _ evidence: EvidenceParams, _ validator: Valid
 ### `init(protobuf:)`
 
 ``` swift
-convenience init(protobuf: Types_ConsensusParams)
+convenience init(protobuf: Tendermint_Abci_Types_ConsensusParams)
 ```
 
 ## Properties
