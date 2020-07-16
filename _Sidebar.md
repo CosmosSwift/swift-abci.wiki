@@ -14,7 +14,6 @@
   - [NIOABCIServer](/NIOABCIServer)
   - [PartSetHeader](/PartSetHeader)
   - [Proof](/Proof)
-  - [ProofOp](/ProofOp)
   - [PubKey](/PubKey)
   - [Query](/Query)
   - [ResponseBase](/ResponseBase)
@@ -42,5 +41,6 @@
 
   - [ABCIApplication](/ABCIApplication)
   - [ABCIServer](/ABCIServer)
+  - [DataConvertible](/DataConvertible)
 
 </details>
