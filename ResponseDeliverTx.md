@@ -6,15 +6,7 @@ public class ResponseDeliverTx: ResponseBase
 
 ## Inheritance
 
-[`ResponseBase`](/ResponseBase)
-
-## Initializers
-
-### `init(_:_:_:_:_:_:_:)`
-
-``` swift
-private init(_ code: UInt32, _ data: Data, _ log: String, _ gasWanted: Int64, _ gasUsed: Int64, _ events: [Event], _ codespace: String)
-```
+[`ResponseBase`](./ResponseBase)
 
 ## Properties
 

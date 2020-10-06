@@ -8,7 +8,7 @@ public protocol ABCIApplication
 
 ## Requirements
 
-## initChain(\_:\_:\_:\_:\_:)
+### initChain(\_:​\_:​\_:​\_:​\_:​)
 
 Called only once usually at genesis or when blockheight == 0
 see info()
@@ -17,19 +17,19 @@ see info()
 func initChain(_ time: Date, _ chainId: String, _ consensusParams: ConsensusParams, _ updates: [ValidatorUpdate], _ appStateBytes: Data) -> ResponseInitChain
 ```
 
-### Parameters
+#### Parameters
 
-  - time: - time: The time of initialisation.
-  - chainId: - chainId: The unique identifier of the chain.
-  - consensusParams: - consensusParams: Starting Consensus Parameters.
-  - updates: - updates: Array of Validator Updates.
-  - appStateBytes: - appStateBytes: Initial application state.
+  - time: The time of initialisation.
+  - chainId: The unique identifier of the chain.
+  - consensusParams: Starting Consensus Parameters.
+  - updates: Array of Validator Updates.
+  - appStateBytes: Initial application state.
 
-### Returns
+#### Returns
 
 The message sent with the command.
 
-## info(\_:\_:\_:)
+### info(\_:​\_:​\_:​)
 
 Called by ABCI when the app first starts. A stateful application
 should alway return the last blockhash and blockheight to prevent Tendermint
@@ -39,17 +39,17 @@ replaying from the beginning. If blockheight == 0, Tendermint will call init\_ch
 func info(_ version: String, _ blockVersion: UInt64, _ p2pVersion: UInt64) -> ResponseInfo
 ```
 
-### Parameters
+#### Parameters
 
-  - version: - version: The message to echo.
-  - blockVersion: - blockVersion: The message to echo.
-  - p2pVersion: - p2pVersion: The message to echo.
+  - version: The message to echo.
+  - blockVersion: The message to echo.
+  - p2pVersion: The message to echo.
 
-### Returns
+#### Returns
 
 The message sent with the command.
 
-## echo(\_:)
+### echo(\_:​)
 
 Echos the provided message through the Redis instance.
 
@@ -57,15 +57,15 @@ Echos the provided message through the Redis instance.
 func echo(_ message: String) -> ResponseEcho
 ```
 
-### Parameters
+#### Parameters
 
-  - message: - message: The message to echo.
+  - message: The message to echo.
 
-### Returns
+#### Returns
 
 The message sent with the command.
 
-## flush()
+### flush()
 
 Flushes the server.
 Usually sent after every message.
@@ -74,7 +74,7 @@ Usually sent after every message.
 func flush()
 ```
 
-## setOption(\_:\_:)
+### setOption(\_:​\_:​)
 
 Can be used to set key value pairs in storage. Not always used.
 
@@ -82,14 +82,14 @@ Can be used to set key value pairs in storage. Not always used.
 func setOption(_ key: String, _ value: String) -> ResponseSetOption
 ```
 
-### Parameters
+#### Parameters
 
-  - key: - key:
-  - value: - value:
+  - key:
+  - value:
 
-### Returns
+#### Returns
 
-## deliverTx(\_:)
+### deliverTx(\_:​)
 
 Process the tx and apply state changes.
 This is called via the consensus connection.
@@ -99,13 +99,13 @@ A non-zero response code implies an error and will reject the tx
 func deliverTx(_ tx: Data) -> ResponseDeliverTx
 ```
 
-### Parameters
+#### Parameters
 
-  - tx: - tx:
+  - tx:
 
-### Returns
+#### Returns
 
-## checkTx(\_:)
+### checkTx(\_:​)
 
 Use to validate incoming transactions.  If Result.ok is returned,
 the Tx will be added to Tendermint's mempool for consideration in a block.
@@ -115,13 +115,13 @@ A non-zero response code implies an error and will reject the tx
 func checkTx(_ tx: Data) -> ResponseCheckTx
 ```
 
-### Parameters
+#### Parameters
 
-  - tx: - tx:
+  - tx:
 
-### Returns
+#### Returns
 
-## query(\_:)
+### query(\_:​)
 
 This is commonly used to query the state of the application.
 A non-zero 'code' in the response is used to indicate and error.
@@ -130,17 +130,17 @@ A non-zero 'code' in the response is used to indicate and error.
 func query(_ q: Query) -> ResponseQuery
 ```
 
-### Parameters
+#### Parameters
 
-  - q: - q:
+  - q:
 
-### Returns
+#### Returns
 
-## beginBlock(\_:\_:\_:\_:)
+### beginBlock(\_:​\_:​\_:​\_:​)
 
-Called during the consensus process.  The overall flow is:
+Called during the consensus process.  The overall flow is:​
 begin\_block()
-for each tx:
+for each tx:​
 deliver\_tx(tx)
 end\_block()
 commit()
@@ -149,16 +149,16 @@ commit()
 func beginBlock(_ hash: Data, _ header: Header, _ lastCommitInfo: LastCommitInfo, _ byzantineValidators: [Evidence]) -> ResponseBeginBlock
 ```
 
-### Parameters
+#### Parameters
 
-  - hash: - hash:
-  - header: - header:
-  - lastCommitInfo: - lastCommitInfo:
-  - byzantineValidators: - byzantineValidators:
+  - hash:
+  - header:
+  - lastCommitInfo:
+  - byzantineValidators:
 
-### Returns
+#### Returns
 
-## endBlock(\_:)
+### endBlock(\_:​)
 
 Called at the end of processing. If this is a stateful application
 you can use the height from here to record the last\_block\_height
@@ -168,13 +168,13 @@ Consensus parameters update
 func endBlock(_ height: Int64) -> ResponseEndBlock
 ```
 
-### Parameters
+#### Parameters
 
-  - height: - height:
+  - height:
 
-### Returns
+#### Returns
 
-## commit()
+### commit()
 
 Called to get the result of processing transactions.  If this is a
 stateful application using a Merkle Tree, this method should return
@@ -184,4 +184,4 @@ the root hash of the Merkle Tree in the Result data field
 func commit() -> ResponseCommit
 ```
 
-### Returns
+#### Returns

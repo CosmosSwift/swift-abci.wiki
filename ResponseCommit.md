@@ -6,7 +6,7 @@ public class ResponseCommit: ResponseBase
 
 ## Inheritance
 
-[`ResponseBase`](/ResponseBase)
+[`ResponseBase`](./ResponseBase)
 
 ## Methods
 

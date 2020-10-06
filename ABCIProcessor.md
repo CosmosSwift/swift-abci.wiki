@@ -16,9 +16,9 @@ public static func process(_ bytes: [UInt8], _ application: ABCIApplication, _ l
 
 #### Parameters
 
-  - bytes: - bytes: the message.
-  - application: - application: the ABCI Server processing the messages.
-  - logger: - logger: Logger.
+  - bytes: the message.
+  - application: the ABCI Server processing the messages.
+  - logger: Logger.
 
 #### Returns
 

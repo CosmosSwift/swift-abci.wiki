@@ -12,12 +12,6 @@ public class LastCommitInfo
 public init(_ round: Int32, _ votes: [VoteInfo])
 ```
 
-### `init(protobuf:)`
-
-``` swift
-convenience init(protobuf: Tendermint_Abci_Types_LastCommitInfo)
-```
-
 ## Properties
 
 ### `round`

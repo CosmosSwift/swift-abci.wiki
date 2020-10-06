@@ -12,12 +12,6 @@ public class BlockID
 public init(_ hash: Data, _ parts: PartSetHeader)
 ```
 
-### `init(protobuf:)`
-
-``` swift
-convenience init(protobuf: Tendermint_Abci_Types_BlockID)
-```
-
 ## Properties
 
 ### `hash`

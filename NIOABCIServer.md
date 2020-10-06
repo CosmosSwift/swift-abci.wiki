@@ -6,7 +6,7 @@ public final class NIOABCIServer: ABCIServer
 
 ## Inheritance
 
-[`ABCIServer`](/ABCIServer)
+[`ABCIServer`](./ABCIServer)
 
 ## Initializers
 
@@ -16,26 +16,6 @@ Creates a new ABCI server
 
 ``` swift
 public init(application: ABCIApplication, logger: Logger)
-```
-
-## Properties
-
-### `group`
-
-``` swift
-let group: EventLoopGroup
-```
-
-### `bootstrap`
-
-``` swift
-let bootstrap: ServerBootstrap
-```
-
-### `logger`
-
-``` swift
-let logger: Logger
 ```
 
 ## Methods
@@ -50,8 +30,8 @@ public func start(host: String, port: Int) throws
 
 #### Parameters
 
-  - host: - host: The host as a string. It can be an ip address.
-  - port: - port: The port on which the server is listening.
+  - host: The host as a string. It can be an ip address.
+  - port: The port on which the server is listening.
 
 ### `stop()`
 

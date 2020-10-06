@@ -12,12 +12,6 @@ public class VoteInfo
 public init(_ validator: Validator, _ signedLastBlock: Bool)
 ```
 
-### `init(protobuf:)`
-
-``` swift
-convenience init(protobuf: Tendermint_Abci_Types_VoteInfo)
-```
-
 ## Properties
 
 ### `validator`

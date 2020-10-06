@@ -6,13 +6,7 @@ public protocol DataConvertible
 
 ## Requirements
 
-## init?(data:)
-
-``` swift
-init?(data: Data)
-```
-
-## data
+### data
 
 ``` swift
 var data: Data

@@ -4,20 +4,6 @@
 public class Header
 ```
 
-## Initializers
-
-### `init(_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`
-
-``` swift
-init(_ version: Version, _ chainID: String, _ height: Int64, _ time: Date, _ lastBlockID: BlockID, _ lastCommitHash: Data, _ dataHash: Data, _ validatorsHash: Data, _ nextValidatorsHash: Data, _ consensusHash: Data, _ appHash: Data, _ lastResultsHash: Data, _ evidenceHash: Data, _ proposerAddress: Data)
-```
-
-### `init(protobuf:)`
-
-``` swift
-convenience init(protobuf: Tendermint_Abci_Types_Header)
-```
-
 ## Properties
 
 ### `version`

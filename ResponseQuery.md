@@ -6,15 +6,7 @@ public class ResponseQuery: ResponseBase
 
 ## Inheritance
 
-[`ResponseBase`](/ResponseBase)
-
-## Initializers
-
-### `init(_:_:_:_:_:_:_:_:)`
-
-``` swift
-private init(_ code: UInt32, _ index: Int64, _ key: Data, _ value: Data, _ proof: Proof, _ height: Int64, _ codespace: String, _ log: String)
-```
+[`ResponseBase`](./ResponseBase)
 
 ## Properties
 

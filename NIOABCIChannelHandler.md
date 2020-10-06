@@ -30,20 +30,6 @@ public typealias OutboundOut = ByteBuffer
 public init(_ application: ABCIApplication, _ logger: Logger)
 ```
 
-## Properties
-
-### `application`
-
-``` swift
-let application: ABCIApplication
-```
-
-### `logger`
-
-``` swift
-let logger: Logger
-```
-
 ## Methods
 
 ### `channelRead(context:data:)`

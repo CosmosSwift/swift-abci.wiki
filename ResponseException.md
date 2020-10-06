@@ -9,5 +9,5 @@ public class ResponseException
 ### `error`
 
 ``` swift
-let error: String
+let error: String = ""
 ```
