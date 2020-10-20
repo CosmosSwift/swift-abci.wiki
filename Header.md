@@ -1,7 +1,7 @@
 # Header
 
 ``` swift
-public class Header
+public struct Header
 ```
 
 ## Properties

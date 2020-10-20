@@ -1,15 +1,15 @@
 # BlockID
 
 ``` swift
-public class BlockID
+public struct BlockID
 ```
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(hash:parts:)`
 
 ``` swift
-public init(_ hash: Data, _ parts: PartSetHeader)
+public init(hash: Data, parts: PartSetHeader)
 ```
 
 ## Properties

@@ -1,15 +1,15 @@
 # ConsensusParams
 
 ``` swift
-public class ConsensusParams
+public struct ConsensusParams
 ```
 
 ## Initializers
 
-### `init(_:_:_:)`
+### `init(block:evidence:validator:)`
 
 ``` swift
-public init(_ block: BlockParams, _ evidence: EvidenceParams, _ validator: ValidatorParams)
+public init(block: BlockParams = BlockParams(), evidence: EvidenceParams = EvidenceParams(), validator: ValidatorParams = ValidatorParams())
 ```
 
 ## Properties

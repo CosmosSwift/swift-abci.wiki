@@ -1,6 +1,6 @@
 # ABCIApplication
 
-ABCI apps should comply to the following protocol
+ABCI apps should comply to the following protocol.
 
 ``` swift
 public protocol ABCIApplication
@@ -8,180 +8,228 @@ public protocol ABCIApplication
 
 ## Requirements
 
-### initChain(\_:​\_:​\_:​\_:​\_:​)
+### echo(request:​)
 
-Called only once usually at genesis or when blockheight == 0
-see info()
+Echoes a string to test an abci client/server implementation.
 
 ``` swift
-func initChain(_ time: Date, _ chainId: String, _ consensusParams: ConsensusParams, _ updates: [ValidatorUpdate], _ appStateBytes: Data) -> ResponseInitChain
+func echo(request: RequestEcho) -> ResponseEcho
 ```
 
 #### Parameters
 
-  - time: The time of initialisation.
-  - chainId: The unique identifier of the chain.
-  - consensusParams: Starting Consensus Parameters.
-  - updates: Array of Validator Updates.
-  - appStateBytes: Initial application state.
+  - request: `Echo` ABCI message request.
 
 #### Returns
 
-The message sent with the command.
-
-### info(\_:​\_:​\_:​)
-
-Called by ABCI when the app first starts. A stateful application
-should alway return the last blockhash and blockheight to prevent Tendermint
-replaying from the beginning. If blockheight == 0, Tendermint will call init\_chain
-
-``` swift
-func info(_ version: String, _ blockVersion: UInt64, _ p2pVersion: UInt64) -> ResponseInfo
-```
-
-#### Parameters
-
-  - version: The message to echo.
-  - blockVersion: The message to echo.
-  - p2pVersion: The message to echo.
-
-#### Returns
-
-The message sent with the command.
-
-### echo(\_:​)
-
-Echos the provided message through the Redis instance.
-
-``` swift
-func echo(_ message: String) -> ResponseEcho
-```
-
-#### Parameters
-
-  - message: The message to echo.
-
-#### Returns
-
-The message sent with the command.
+`Echo` ABCI message response.
 
 ### flush()
 
-Flushes the server.
-Usually sent after every message.
+Signals that messages queued on the client should be flushed to the server.
 
 ``` swift
 func flush()
 ```
 
-### setOption(\_:​\_:​)
+`flush` is called periodically to ensure asynchronous requests are actually sent,
+and is called immediately to make a synchronous request, which returns when
+the `flush` response comes back.
 
-Can be used to set key value pairs in storage. Not always used.
+### info(request:​)
+
+Returns information about the application state.
 
 ``` swift
-func setOption(_ key: String, _ value: String) -> ResponseSetOption
+func info(request: RequestInfo) -> ResponseInfo
 ```
+
+Used to sync Tendermint with the application during a handshake that happens on startup.
+A stateful application should alway return `lastBlockHash` and `lastBlockHeight` to prevent Tendermint
+from replaying from the beginning. If `lastBlockHeight` == 0, Tendermint will call `initChain`.
+
+NOTICE:
+
+  - Called when the app first starts.
+
+  - The returned `appVersion` will be included in the `Header` of every block.
+
+  - Tendermint expects `lastBlockAppHash` and `lastBlockHeight` to be updated during `Commit`,
+    ensuring that `Commit` is never called twice for the same block height.
 
 #### Parameters
 
-  - key:
-  - value:
+  - request: `Info` ABCI message request.
 
 #### Returns
 
-### deliverTx(\_:​)
+`Info` ABCI message response.
 
-Process the tx and apply state changes.
-This is called via the consensus connection.
-A non-zero response code implies an error and will reject the tx
+### initChain(request:​)
+
+Initializes the chain.
 
 ``` swift
-func deliverTx(_ tx: Data) -> ResponseDeliverTx
+func initChain(request: RequestInitChain) -> ResponseInitChain
 ```
+
+This allows the app to decide if it wants to accept the initial validator set proposed by tendermint
+(ie. in the genesis file), or if it wants to use a different one, perhaps computed based on some
+application specific information in the genesis file.
+
+NOTICE:
+
+  - Called only once usually at genesis or when the block height is 0.
+
+  - If `ResponseInitChain.validators` is empty, the initial validator set will be `RequestInitChain.validators`.
+
+  - If `ResponseInitChainQuery.validators` is not empty, it will be the initial validator set regardless of what is in `RequestInitChain.validators`.
 
 #### Parameters
 
-  - tx:
+  - request: `InitChain` ABCI message request.
 
 #### Returns
 
-### checkTx(\_:​)
+`InitChain` ABCI message response.
 
-Use to validate incoming transactions.  If Result.ok is returned,
-the Tx will be added to Tendermint's mempool for consideration in a block.
-A non-zero response code implies an error and will reject the tx
+### query(request:​)
+
+Queries data from the application at current or past height.
 
 ``` swift
-func checkTx(_ tx: Data) -> ResponseCheckTx
+func query(request: RequestQuery) -> ResponseQuery
 ```
+
+A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
 
 #### Parameters
 
-  - tx:
+  - request: `Query` ABCI message request.
 
 #### Returns
 
-### query(\_:​)
+`Query` ABCI message response.
 
-This is commonly used to query the state of the application.
-A non-zero 'code' in the response is used to indicate and error.
+### beginBlock(request:​)
+
+Signals the beginning of a new block.
 
 ``` swift
-func query(_ q: Query) -> ResponseQuery
+func beginBlock(request: RequestBeginBlock) -> ResponseBeginBlock
 ```
+
+NOTICE:
+
+  - Called prior to any `DeliverTx` message.
+
+  - The header contains the height, timestamp, and more - it exactly matches the Tendermint block header.
+
+  - `RequestBeginBlock.lastCommitInfo` and `RequestBeginBlock.byzantineValidators` can be used to determine rewards and punishments for the validators.
+
+  - Validators here do not include public keys.
 
 #### Parameters
 
-  - q:
+  - request: `BeginBlock` ABCI message request.
 
 #### Returns
 
-### beginBlock(\_:​\_:​\_:​\_:​)
+`BeginBlock` ABCI message response.
 
-Called during the consensus process.  The overall flow is:​
-begin\_block()
-for each tx:​
-deliver\_tx(tx)
-end\_block()
-commit()
+### checkTx(request:​)
+
+Checks transactions before letting the local node insert them in its  mempool.
 
 ``` swift
-func beginBlock(_ hash: Data, _ header: Header, _ lastCommitInfo: LastCommitInfo, _ byzantineValidators: [Evidence]) -> ResponseBeginBlock
+func checkTx(request: RequestCheckTx) -> ResponseCheckTx
 ```
+
+Technically optional, since `CheckTx` is not involved in processing blocks.
+The transactions may come from an external user or another node.
+`CheckTx` need not execute the transaction in full, but rather a light-weight
+yet stateful validation, like checking signatures and account balances,
+but not running code in a virtual machine.
+Transactions where `ResponseCheckTx.code` is not zero will be rejected.
+They will not be broadcasted to other nodes or included in a proposal block.
 
 #### Parameters
 
-  - hash:
-  - header:
-  - lastCommitInfo:
-  - byzantineValidators:
+  - request: `CheckTx` ABCI message request.
 
 #### Returns
 
-### endBlock(\_:​)
+`CheckTx` ABCI message response.
 
-Called at the end of processing. If this is a stateful application
-you can use the height from here to record the last\_block\_height
-Consensus parameters update
+### deliverTx(request:​)
+
+Executes transactions in full.
 
 ``` swift
-func endBlock(_ height: Int64) -> ResponseEndBlock
+func deliverTx(request: RequestDeliverTx) -> ResponseDeliverTx
 ```
+
+Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 
 #### Parameters
 
-  - height:
+  - request: `DeliverTx` ABCI message request.
 
 #### Returns
+
+`DeliverTx` ABCI message response.
+
+### endBlock(request:​)
+
+Signals the end of a block.
+
+``` swift
+func endBlock(request: RequestEndBlock) -> ResponseEndBlock
+```
+
+Called after all transactions, prior to `Commit`.
+Validator updates returned by block `H` impact blocks `H+1`, `H+2` and `H+3`, but only
+affects changes on the validator set of `H+2`:
+
+  - `H+1`: `nextValidatorHash`.
+
+  - `H+2`: `validatorHash` and thus the validator set.
+
+  - `H+3`: `lastCommitInfo` ie. the last validator set.
+    Consensus params returned for block `H` apply for block `H+1`.
+
+#### Parameters
+
+  - request: `EndBlock` ABCI message request.
+
+#### Returns
+
+`EndBlock` ABCI message response.
 
 ### commit()
 
-Called to get the result of processing transactions.  If this is a
-stateful application using a Merkle Tree, this method should return
-the root hash of the Merkle Tree in the Result data field
+Persists the application state.
 
 ``` swift
 func commit() -> ResponseCommit
 ```
 
+Optionally return a Merkle root hash of the applications state.
+`ResponseCommit.data` is included as the `Header.appHash` in the next block.
+Later calls to `Query` can return proofs about the application state anchored in this Merkle root hash
+
+NOTICE:
+
+  - Developers can return whatever they want here (nothing, a constant string, etc.), so long as it is deterministic
+    It must be a function of what came from `BeginBlock`, `DeliverTx` and `EndBlock` messages.
+    Use `ResponseCommit.retainHeight` with caution. If all nodes in the network remove historical blocks then data is permanently lost,
+    and no new node will be able to join the network and bootstrap. Historical blocks may also be required for other purposes, e.g. auditing,
+    replay of non-persisted heights, light client verification and so on.
+
+#### Parameters
+
+  - request: `Commit` ABCI message request.
+
 #### Returns
+
+`Commit` ABCI message response.

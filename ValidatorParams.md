@@ -1,7 +1,7 @@
 # ValidatorParams
 
 ``` swift
-public class ValidatorParams
+public struct ValidatorParams
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public class ValidatorParams
 ### `init(pubKeyTypes:)`
 
 ``` swift
-public init(pubKeyTypes: [String])
+public init(pubKeyTypes: [String] = ["ed25519"])
 ```
 
 ## Properties

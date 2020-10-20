@@ -24,10 +24,10 @@ public typealias OutboundOut = ByteBuffer
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(application:logger:)`
 
 ``` swift
-public init(_ application: ABCIApplication, _ logger: Logger)
+public init(application: ABCIApplication, logger: Logger)
 ```
 
 ## Methods

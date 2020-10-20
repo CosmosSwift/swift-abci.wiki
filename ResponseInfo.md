@@ -1,16 +1,54 @@
 # ResponseInfo
 
+Returns information about the application state.
+
 ``` swift
-public class ResponseInfo
+public struct ResponseInfo
 ```
+
+Used to sync Tendermint with the application during a handshake that happens on startup.
+A stateful application should alway return `lastBlockHash` and `lastBlockHeight` to prevent Tendermint
+from replaying from the beginning. If `lastBlockHeight` == 0, Tendermint will call `initChain`.
+
+NOTICE:
+
+  - Called when the app first starts.
+
+  - The returned `appVersion` will be included in the `Header` of every block.
+
+  - Tendermint expects `lastBlockAppHash` and `lastBlockHeight` to be updated during `Commit`,
+    ensuring that `Commit` is never called twice for the same block height.
 
 ## Initializers
 
-### `init(_:_:_:_:_:)`
+### `init(data:version:appVersion:lastBlockHeight:lastBlockAppHash:)`
+
+Returns information about the application state.
 
 ``` swift
-public init(_ data: String = "", _ version: String = "", _ appVersion: UInt64 = 0, _ lastBlockHeight: Int64 = 0, _ lastBlockAppHash: Data = Data())
+public init(data: String = "", version: String = "", appVersion: UInt64 = 0, lastBlockHeight: Int64 = 0, lastBlockAppHash: Data = Data())
 ```
+
+Used to sync Tendermint with the application during a handshake that happens on startup.
+A stateful application should alway return `lastBlockHash` and `lastBlockHeight` to prevent Tendermint
+from replaying from the beginning. If `lastBlockHeight` == 0, Tendermint will call `initChain`.
+
+NOTICE:
+
+  - Called when the app first starts.
+
+  - The returned `appVersion` will be included in the `Header` of every block.
+
+  - Tendermint expects `lastBlockAppHash` and `lastBlockHeight` to be updated during `Commit`,
+    ensuring that `Commit` is never called twice for the same block height.
+
+#### Parameters
+
+  - data: Some arbitrary information. Defaults to an empty string.
+  - version: The application software semantic version. Defaults to an empty string.
+  - appVersion: The application protocol version. Defaults to `0`.
+  - lastBlockHeight: Latest block for which the app has called Commit. Defaults to `0`.
+  - lastBlockAppHash: Latest result of Commit. Defaults to an empty `Data` value.
 
 ## Properties
 

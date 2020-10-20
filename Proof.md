@@ -1,7 +1,7 @@
 # Proof
 
 ``` swift
-public class Proof
+public struct Proof
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public class Proof
 ### `init(total:index:leafHash:aunts:)`
 
 ``` swift
-public init(total: Int64, index: Int64, leafHash: Data, aunts: [Data])
+public init(total: Int64 = 0, index: Int64 = 0, leafHash: Data = Data(), aunts: [Data] = [])
 ```
 
 ## Properties

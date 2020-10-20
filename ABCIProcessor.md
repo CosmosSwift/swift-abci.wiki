@@ -6,12 +6,12 @@ public struct ABCIProcessor
 
 ## Methods
 
-### `process(_:_:_:)`
+### `process(bytes:application:logger:)`
 
 Proceses the incoming ABCI messages from Tendermint Core.
 
 ``` swift
-public static func process(_ bytes: [UInt8], _ application: ABCIApplication, _ logger: Logger) -> [UInt8]
+public static func process(bytes: [UInt8], application: ABCIApplication, logger: Logger) -> [UInt8]
 ```
 
 #### Parameters

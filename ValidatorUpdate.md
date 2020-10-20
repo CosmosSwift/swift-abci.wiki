@@ -1,7 +1,7 @@
 # ValidatorUpdate
 
 ``` swift
-public class ValidatorUpdate
+public struct ValidatorUpdate
 ```
 
 ## Initializers

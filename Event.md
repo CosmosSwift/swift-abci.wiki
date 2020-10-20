@@ -1,15 +1,15 @@
 # Event
 
 ``` swift
-public class Event
+public struct Event
 ```
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(type:attributes:)`
 
 ``` swift
-public init(_ type: String, _ attributes: [Data: Data])
+public init(type: String, attributes: [Data: Data])
 ```
 
 ## Properties

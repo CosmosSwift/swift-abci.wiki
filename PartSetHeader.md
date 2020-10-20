@@ -1,7 +1,7 @@
 # PartSetHeader
 
 ``` swift
-public class PartSetHeader
+public struct PartSetHeader
 ```
 
 ## Initializers

@@ -1,7 +1,7 @@
 # PubKey
 
 ``` swift
-public class PubKey
+public struct PubKey
 ```
 
 ## Initializers

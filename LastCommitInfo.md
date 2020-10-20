@@ -1,7 +1,7 @@
 # LastCommitInfo
 
 ``` swift
-public class LastCommitInfo
+public struct LastCommitInfo
 ```
 
 ## Initializers

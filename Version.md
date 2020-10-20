@@ -1,7 +1,7 @@
 # Version
 
 ``` swift
-public class Version
+public struct Version
 ```
 
 ## Initializers
