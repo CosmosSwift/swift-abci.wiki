@@ -9,7 +9,7 @@ public struct PartSetHeader
 ### `init(_:_:)`
 
 ``` swift
-public init(_ total: Int32, _ hash: Data)
+public init(_ total: UInt32, _ hash: Data)
 ```
 
 ## Properties
@@ -17,7 +17,7 @@ public init(_ total: Int32, _ hash: Data)
 ### `total`
 
 ``` swift
-let total: Int32
+let total: UInt32
 ```
 
 ### `hash`

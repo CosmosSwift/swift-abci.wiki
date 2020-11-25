@@ -9,7 +9,7 @@ public struct ValidatorUpdate
 ### `init(_:_:)`
 
 ``` swift
-public init(_ pubKey: PubKey, _ power: Int64)
+public init(_ pubKey: PublicKey, _ power: Int64)
 ```
 
 ## Properties
@@ -17,7 +17,7 @@ public init(_ pubKey: PubKey, _ power: Int64)
 ### `pubKey`
 
 ``` swift
-let pubKey: PubKey
+let pubKey: PublicKey
 ```
 
 ### `power`

@@ -10,12 +10,12 @@ A Merkle proof may be returned with a self-describing `type` property to support
 
 ## Initializers
 
-### `init(code:log:info:index:key:value:proof:height:codespace:)`
+### `init(code:log:info:index:key:value:proofOps:height:codespace:)`
 
 Queries data from the application at current or past height.
 
 ``` swift
-public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Data = Data(), proof: Proof = Proof(), height: Int64 = 0, codespace: String = "")
+public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Data = Data(), proofOps: ProofOps = ProofOps(), height: Int64 = 0, codespace: String = "")
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -28,7 +28,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
   - index: The index of the key in the tree. Defaults to `0`.
   - key: The key of the matching data. Defaults to an empty `Data` value.
   - value: The value of the matching data. Defaults to an empty `Data` value.
-  - proof: Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`. This parameter is optional.
+  - proofOps: Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`. This parameter is optional.
   - height: The block height from which data was derived. Note that this is the height of the block containing the application's Merkle root hash, which represents the state as it was after committing the block at `height - 1`. Defaults to `0`.
   - codespace: Namespace for the `code`. Defaults to an empty string.
 
@@ -82,12 +82,12 @@ The value of the matching data.
 let value: Data
 ```
 
-### `proof`
+### `proofOps`
 
 Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`.
 
 ``` swift
-let proof: Proof
+let proofOps: ProofOps
 ```
 
 ### `height`

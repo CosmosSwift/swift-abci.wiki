@@ -1,7 +1,7 @@
 # ProofOp
 
 ``` swift
-public class ProofOp
+public struct ProofOp
 ```
 
 ## Initializers
