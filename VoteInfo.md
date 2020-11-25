@@ -1,15 +1,15 @@
 # VoteInfo
 
 ``` swift
-public class VoteInfo
+public struct VoteInfo
 ```
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(validator:signedLastBlock:)`
 
 ``` swift
-public init(_ validator: Validator, _ signedLastBlock: Bool)
+public init(validator: Validator, signedLastBlock: Bool)
 ```
 
 ## Properties

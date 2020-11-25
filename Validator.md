@@ -1,7 +1,7 @@
 # Validator
 
 ``` swift
-public class Validator
+public struct Validator
 ```
 
 ## Initializers
