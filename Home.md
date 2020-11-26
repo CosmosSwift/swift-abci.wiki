@@ -1,6 +1,8 @@
 # Types
 
   - [ABCIProcessor](./ABCIProcessor)
+  - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk)
+  - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk)
   - [RequestBeginBlock](./RequestBeginBlock)
   - [ResponseBeginBlock](./ResponseBeginBlock):
     Signals the beginning of a new block.
@@ -29,6 +31,18 @@
   - [RequestInitChain](./RequestInitChain)
   - [ResponseInitChain](./ResponseInitChain):
     Initializes the chain.
+  - [ResponseListSnapshots](./ResponseListSnapshots):
+    Used during state sync to discover available snapshots on peers.
+  - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk)
+  - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk)
+  - [RequestOfferSnapshot](./RequestOfferSnapshot)
+  - [ResponseOfferSnapshot](./ResponseOfferSnapshot):
+    `OfferSnapshot` is called when bootstrapping a node using state sync.
+    The application may accept or reject snapshots as appropriate.
+    Upon accepting, Tendermint will retrieve and apply snapshot chunks via `ApplySnapshotChunk`.
+    The application may also choose to reject a snapshot in the chunk response,
+    in which case it should be prepared to accept further `OfferSnapshot` calls.
+  - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot_Result)
   - [RequestQuery](./RequestQuery)
   - [ResponseQuery](./ResponseQuery):
     Queries data from the application at current or past height.
@@ -48,6 +62,8 @@
   - [ProofOp](./ProofOp)
   - [ProofOps](./ProofOps)
   - [PublicKey](./PublicKey)
+  - [Snapshot](./Snapshot):
+    Used for state sync snapshots.
   - [Validator](./Validator)
   - [ValidatorParams](./ValidatorParams)
   - [ValidatorUpdate](./ValidatorUpdate)

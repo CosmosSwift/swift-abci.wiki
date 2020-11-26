@@ -71,3 +71,27 @@ public func endBlock(request: RequestEndBlock) -> ResponseEndBlock
 ``` swift
 public func commit() -> ResponseCommit
 ```
+
+### `listSnapshots()`
+
+``` swift
+public func listSnapshots() -> ResponseListSnapshots
+```
+
+### `offerSnapshot(request:)`
+
+``` swift
+public func offerSnapshot(request: RequestOfferSnapshot) -> ResponseOfferSnapshot
+```
+
+### `loadSnapshotChunk(request:)`
+
+``` swift
+public func loadSnapshotChunk(request: RequestLoadSnapshotChunk) -> ResponseLoadSnapshotChunk
+```
+
+### `applySnapshotChunk(request:)`
+
+``` swift
+public func applySnapshotChunk(request: RequestApplySnapshotChunk) -> ResponseApplySnapshotChunk
+```
