@@ -1,8 +1,13 @@
 # Types
 
   - [ABCIProcessor](./ABCIProcessor)
-  - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk)
-  - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk)
+  - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk):
+    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
+    Tendermint will not do this unless instructed by the application.
+  - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk):
+    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
+    Tendermint will not do this unless instructed by the application.
+  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk_Result)
   - [RequestBeginBlock](./RequestBeginBlock)
   - [ResponseBeginBlock](./ResponseBeginBlock):
     Signals the beginning of a new block.
@@ -20,7 +25,8 @@
   - [RequestDeliverTx](./RequestDeliverTx)
   - [ResponseDeliverTx](./ResponseDeliverTx):
     Executes transactions in full.
-  - [RequestEcho](./RequestEcho)
+  - [RequestEcho](./RequestEcho):
+    Echoes a string to test an abci client/server implementation.
   - [ResponseEcho](./ResponseEcho):
     Echoes a string to test an abci client/server implementation.
   - [RequestEndBlock](./RequestEndBlock)
@@ -33,8 +39,10 @@
     Initializes the chain.
   - [ResponseListSnapshots](./ResponseListSnapshots):
     Used during state sync to discover available snapshots on peers.
-  - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk)
-  - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk)
+  - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk):
+    Used during state sync to retrieve snapshot chunks from peers.
+  - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk):
+    Used during state sync to retrieve snapshot chunks from peers.
   - [RequestOfferSnapshot](./RequestOfferSnapshot)
   - [ResponseOfferSnapshot](./ResponseOfferSnapshot):
     `OfferSnapshot` is called when bootstrapping a node using state sync.

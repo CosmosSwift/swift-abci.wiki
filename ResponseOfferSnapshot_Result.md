@@ -8,7 +8,7 @@ public enum Result
 
 ### `unknown`
 
-Unknown result, abort all snapshot restoration
+Unknown result, abort all snapshot restoration.
 
 ``` swift
 case unknown
@@ -16,7 +16,7 @@ case unknown
 
 ### `accept`
 
-Snapshot accepted, apply chunks
+Snapshot accepted, apply chunks.
 
 ``` swift
 case accept
@@ -24,7 +24,7 @@ case accept
 
 ### `abort`
 
-Abort all snapshot restoration
+Abort all snapshot restoration.
 
 ``` swift
 case abort
@@ -32,7 +32,7 @@ case abort
 
 ### `reject`
 
-Reject this specific snapshot, try others
+Reject this specific snapshot, try others.
 
 ``` swift
 case reject
@@ -40,7 +40,7 @@ case reject
 
 ### `rejectFormat`
 
-Reject all snapshots of this `format`, try others
+Reject all snapshots of this `format`, try others.
 
 ``` swift
 case rejectFormat
@@ -48,7 +48,7 @@ case rejectFormat
 
 ### `rejectSender`
 
-Reject all snapshots from the sender(s), try others
+Reject all snapshots from the sender(s), try others.
 
 ``` swift
 case rejectSender

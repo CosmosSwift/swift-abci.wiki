@@ -33,6 +33,7 @@
   - [RequestOfferSnapshot](./RequestOfferSnapshot)
   - [RequestQuery](./RequestQuery)
   - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk)
+  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk.Result)
   - [ResponseBeginBlock](./ResponseBeginBlock)
   - [ResponseCheckTx](./ResponseCheckTx)
   - [ResponseCommit](./ResponseCommit)
