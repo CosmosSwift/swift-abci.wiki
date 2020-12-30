@@ -4,6 +4,10 @@
 public enum PublicKey
 ```
 
+## Inheritance
+
+`Equatable`
+
 ## Enumeration Cases
 
 ### `ed25519`
@@ -22,4 +26,12 @@ case secp256K1(: Data)
 
 ``` swift
 case none
+```
+
+## Methods
+
+### `==(lhs:rhs:)`
+
+``` swift
+public static func ==(lhs: PublicKey, rhs: PublicKey) -> Bool
 ```
