@@ -39,7 +39,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Response code. Code `0` expresses success, anything else expresses failure.
 
 ``` swift
-let code: UInt32
+var code: UInt32
 ```
 
 ### `log`
@@ -47,7 +47,7 @@ let code: UInt32
 The output of the application's logger. May be non-deterministic.
 
 ``` swift
-let log: String
+var log: String
 ```
 
 ### `info`
@@ -55,7 +55,7 @@ let log: String
 Additional information. May be non-deterministic.
 
 ``` swift
-let info: String
+var info: String
 ```
 
 ### `index`
@@ -63,7 +63,7 @@ let info: String
 The index of the key in the tree.
 
 ``` swift
-let index: Int64
+var index: Int64
 ```
 
 ### `key`
@@ -79,7 +79,7 @@ var key: Data
 The value of the matching data.
 
 ``` swift
-let value: Data
+var value: Data
 ```
 
 ### `proofOps`
@@ -87,7 +87,7 @@ let value: Data
 Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`.
 
 ``` swift
-let proofOps: ProofOps
+var proofOps: ProofOps
 ```
 
 ### `height`
@@ -96,7 +96,7 @@ The block height from which data was derived. Note that this is the height of th
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-let height: Int64
+var height: Int64
 ```
 
 ### `codespace`
@@ -104,5 +104,5 @@ let height: Int64
 Namespace for the `code`.
 
 ``` swift
-let codespace: String
+var codespace: String
 ```

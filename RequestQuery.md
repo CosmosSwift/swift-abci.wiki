@@ -19,7 +19,7 @@ let data: Data
 Path of the request, like an HTTP GET path. Can be used with or in lieu of `data`.
 
 ``` swift
-let path: String
+var path: String
 ```
 
   - Apps MUST interpret `/store` as a query by key on the underlying store.
@@ -34,7 +34,7 @@ Note that this is the height of the block containing the application's Merkle ro
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-let height: Int64
+var height: Int64
 ```
 
 ### `prove`
