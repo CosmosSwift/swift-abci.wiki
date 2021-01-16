@@ -21,13 +21,13 @@ public init(publicKey: PublicKey, power: Int64)
 ### `publicKey`
 
 ``` swift
-let publicKey: PublicKey
+var publicKey: PublicKey
 ```
 
 ### `power`
 
 ``` swift
-let power: Int64
+var power: Int64
 ```
 
 ## Methods
