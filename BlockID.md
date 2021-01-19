@@ -1,8 +1,12 @@
 # BlockID
 
 ``` swift
-public struct BlockID
+public struct BlockID: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

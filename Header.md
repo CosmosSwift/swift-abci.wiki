@@ -1,8 +1,12 @@
 # Header
 
 ``` swift
-public struct Header
+public struct Header: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

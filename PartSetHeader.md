@@ -1,8 +1,12 @@
 # PartSetHeader
 
 ``` swift
-public struct PartSetHeader
+public struct PartSetHeader: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

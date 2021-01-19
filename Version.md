@@ -1,8 +1,12 @@
 # Version
 
 ``` swift
-public struct Version
+public struct Version: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 
