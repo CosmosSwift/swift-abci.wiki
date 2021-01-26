@@ -15,7 +15,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Queries data from the application at current or past height.
 
 ``` swift
-public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Data = Data(), proofOps: ProofOps? = nil, height: Int64 = 0, codespace: String = "")
+public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Data = Data(), proofOps: ProofOps = ProofOps(), height: Int64 = 0, codespace: String = "")
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -87,7 +87,7 @@ var value: Data
 Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`.
 
 ``` swift
-var proofOps: ProofOps?
+var proofOps: ProofOps
 ```
 
 ### `height`
