@@ -13,7 +13,7 @@ public struct Event: Codable
 ### `init(type:attributes:)`
 
 ``` swift
-public init(type: String, attributes: [Data: Data])
+public init(type: String, attributes: [EventAttribute])
 ```
 
 ## Properties
@@ -27,5 +27,5 @@ let type: String
 ### `attributes`
 
 ``` swift
-let attributes: [Data: Data]
+let attributes: [EventAttribute]
 ```

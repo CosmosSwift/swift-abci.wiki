@@ -15,6 +15,7 @@
     They will not be broadcasted to other nodes or included in a proposal block.
   - [ResponseCommit](./ResponseCommit):
     Persists the application state.
+  - [EventAttribute](./EventAttribute)
   - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk):
     Used during state sync to retrieve snapshot chunks from peers.
   - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk):

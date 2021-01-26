@@ -14,12 +14,12 @@ Genesis time.
 let time: Date
 ```
 
-### `chainId`
+### `chainID`
 
 ID of the blockchain.
 
 ``` swift
-let chainId: String
+let chainID: String
 ```
 
 ### `consensusParams`

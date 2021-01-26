@@ -7,6 +7,7 @@
   - [CheckTxType](./CheckTxType)
   - [ConsensusParams](./ConsensusParams)
   - [Event](./Event)
+  - [EventAttribute](./EventAttribute)
   - [Evidence](./Evidence)
   - [EvidenceParams](./EvidenceParams)
   - [Header](./Header)
