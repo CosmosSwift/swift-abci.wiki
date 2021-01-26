@@ -13,7 +13,7 @@ public struct BlockID: Codable
 ### `init(hash:parts:)`
 
 ``` swift
-public init(hash: Data, parts: PartSetHeader)
+public init(hash: Data = Data(), parts: PartSetHeader = PartSetHeader())
 ```
 
 ## Properties

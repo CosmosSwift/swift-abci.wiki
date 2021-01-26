@@ -13,7 +13,7 @@ public struct PartSetHeader: Codable
 ### `init(_:_:)`
 
 ``` swift
-public init(_ total: Int32, _ hash: Data)
+public init(_ total: Int32 = 0, _ hash: Data = Data())
 ```
 
 ## Properties

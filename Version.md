@@ -13,7 +13,7 @@ public struct Version: Codable
 ### `init(_:_:)`
 
 ``` swift
-public init(_ block: UInt64, _ app: UInt64)
+public init(_ block: UInt64 = 0, _ app: UInt64 = 0)
 ```
 
 ## Properties
