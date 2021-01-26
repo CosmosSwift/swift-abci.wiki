@@ -1,8 +1,12 @@
 # BlockParams
 
 ``` swift
-public struct BlockParams
+public struct BlockParams: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

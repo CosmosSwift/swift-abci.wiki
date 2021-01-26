@@ -1,8 +1,12 @@
 # ConsensusParams
 
 ``` swift
-public struct ConsensusParams
+public struct ConsensusParams: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

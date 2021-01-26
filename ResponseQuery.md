@@ -96,7 +96,7 @@ The block height from which data was derived. Note that this is the height of th
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-let height: Int64
+var height: Int64
 ```
 
 ### `codespace`
