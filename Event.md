@@ -1,8 +1,12 @@
 # Event
 
 ``` swift
-public struct Event
+public struct Event: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 
