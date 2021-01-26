@@ -15,6 +15,30 @@
     They will not be broadcasted to other nodes or included in a proposal block.
   - [ResponseCommit](./ResponseCommit):
     Persists the application state.
+  - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk):
+    Used during state sync to retrieve snapshot chunks from peers.
+  - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk):
+    Used during state sync to retrieve snapshot chunks from peers.
+  - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk):
+    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
+    Tendermint will not do this unless instructed by the application.
+  - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk):
+    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
+    Tendermint will not do this unless instructed by the application.
+  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk_Result)
+  - [ResponseListSnapshots](./ResponseListSnapshots):
+    Used during state sync to discover available snapshots on peers.
+  - [RequestOfferSnapshot](./RequestOfferSnapshot)
+  - [ResponseOfferSnapshot](./ResponseOfferSnapshot):
+    `OfferSnapshot` is called when bootstrapping a node using state sync.
+    The application may accept or reject snapshots as appropriate.
+    Upon accepting, Tendermint will retrieve and apply snapshot chunks via `ApplySnapshotChunk`.
+    The application may also choose to reject a snapshot in the chunk response,
+    in which case it should be prepared to accept further `OfferSnapshot` calls.
+  - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot_Result)
+  - [Snapshot](./Snapshot):
+    Used for state sync snapshots.
+  - [PublicKey](./PublicKey)
   - [RequestDeliverTx](./RequestDeliverTx)
   - [ResponseDeliverTx](./ResponseDeliverTx):
     Executes transactions in full.
@@ -43,7 +67,7 @@
   - [LastCommitInfo](./LastCommitInfo)
   - [PartSetHeader](./PartSetHeader)
   - [Proof](./Proof)
-  - [PubKey](./PubKey)
+  - [PubKey1](./PubKey1)
   - [Validator](./Validator)
   - [ValidatorParams](./ValidatorParams)
   - [ValidatorUpdate](./ValidatorUpdate)
