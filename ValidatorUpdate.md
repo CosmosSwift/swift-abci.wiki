@@ -4,36 +4,24 @@
 public struct ValidatorUpdate
 ```
 
-## Inheritance
-
-`Comparable`, `Equatable`
-
 ## Initializers
 
-### `init(publicKey:power:)`
+### `init(_:_:)`
 
 ``` swift
-public init(publicKey: PublicKey, power: Int64)
+public init(_ pubKey: PubKey, _ power: Int64)
 ```
 
 ## Properties
 
-### `publicKey`
+### `pubKey`
 
 ``` swift
-var publicKey: PublicKey
+let pubKey: PubKey
 ```
 
 ### `power`
 
 ``` swift
-var power: Int64
-```
-
-## Methods
-
-### `<(lhs:rhs:)`
-
-``` swift
-public static func <(lhs: ValidatorUpdate, rhs: ValidatorUpdate) -> Bool
+let power: Int64
 ```

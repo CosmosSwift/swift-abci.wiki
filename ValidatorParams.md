@@ -1,12 +1,8 @@
 # ValidatorParams
 
 ``` swift
-public struct ValidatorParams: Codable
+public struct ValidatorParams
 ```
-
-## Inheritance
-
-`Codable`
 
 ## Initializers
 

@@ -1,7 +1,5 @@
 # RequestEcho
 
-Echoes a string to test an abci client/server implementation.
-
 ``` swift
 public struct RequestEcho
 ```

@@ -1,12 +1,8 @@
 # EvidenceParams
 
 ``` swift
-public struct EvidenceParams: Codable
+public struct EvidenceParams
 ```
-
-## Inheritance
-
-`Codable`
 
 ## Initializers
 

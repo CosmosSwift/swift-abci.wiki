@@ -10,10 +10,10 @@ public struct PartSetHeader: Codable
 
 ## Initializers
 
-### `init(total:hash:)`
+### `init(_:_:)`
 
 ``` swift
-public init(total: UInt32 = 0, hash: Data = Data())
+public init(_ total: Int32, _ hash: Data)
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(total: UInt32 = 0, hash: Data = Data())
 ### `total`
 
 ``` swift
-let total: UInt32
+let total: Int32
 ```
 
 ### `hash`

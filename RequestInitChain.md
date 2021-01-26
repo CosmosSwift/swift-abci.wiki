@@ -14,12 +14,12 @@ Genesis time.
 let time: Date
 ```
 
-### `chainID`
+### `chainId`
 
 ID of the blockchain.
 
 ``` swift
-let chainID: String
+let chainId: String
 ```
 
 ### `consensusParams`
@@ -35,7 +35,7 @@ let consensusParams: ConsensusParams
 Initial genesis validators, sorted by voting power.
 
 ``` swift
-var validators: [ValidatorUpdate]
+let validators: [ValidatorUpdate]
 ```
 
 ### `appStateBytes`

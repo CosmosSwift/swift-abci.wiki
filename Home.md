@@ -1,13 +1,6 @@
 # Types
 
   - [ABCIProcessor](./ABCIProcessor)
-  - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk):
-    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
-    Tendermint will not do this unless instructed by the application.
-  - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk):
-    The application can choose to refetch chunks and/or ban P2P peers as appropriate.
-    Tendermint will not do this unless instructed by the application.
-  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk_Result)
   - [RequestBeginBlock](./RequestBeginBlock)
   - [ResponseBeginBlock](./ResponseBeginBlock):
     Signals the beginning of a new block.
@@ -25,8 +18,7 @@
   - [RequestDeliverTx](./RequestDeliverTx)
   - [ResponseDeliverTx](./ResponseDeliverTx):
     Executes transactions in full.
-  - [RequestEcho](./RequestEcho):
-    Echoes a string to test an abci client/server implementation.
+  - [RequestEcho](./RequestEcho)
   - [ResponseEcho](./ResponseEcho):
     Echoes a string to test an abci client/server implementation.
   - [RequestEndBlock](./RequestEndBlock)
@@ -37,20 +29,6 @@
   - [RequestInitChain](./RequestInitChain)
   - [ResponseInitChain](./ResponseInitChain):
     Initializes the chain.
-  - [ResponseListSnapshots](./ResponseListSnapshots):
-    Used during state sync to discover available snapshots on peers.
-  - [RequestLoadSnapshotChunk](./RequestLoadSnapshotChunk):
-    Used during state sync to retrieve snapshot chunks from peers.
-  - [ResponseLoadSnapshotChunk](./ResponseLoadSnapshotChunk):
-    Used during state sync to retrieve snapshot chunks from peers.
-  - [RequestOfferSnapshot](./RequestOfferSnapshot)
-  - [ResponseOfferSnapshot](./ResponseOfferSnapshot):
-    `OfferSnapshot` is called when bootstrapping a node using state sync.
-    The application may accept or reject snapshots as appropriate.
-    Upon accepting, Tendermint will retrieve and apply snapshot chunks via `ApplySnapshotChunk`.
-    The application may also choose to reject a snapshot in the chunk response,
-    in which case it should be prepared to accept further `OfferSnapshot` calls.
-  - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot_Result)
   - [RequestQuery](./RequestQuery)
   - [ResponseQuery](./ResponseQuery):
     Queries data from the application at current or past height.
@@ -59,19 +37,13 @@
   - [CheckTxType](./CheckTxType)
   - [ConsensusParams](./ConsensusParams)
   - [Event](./Event)
-  - [EventAttribute](./EventAttribute)
   - [Evidence](./Evidence)
   - [EvidenceParams](./EvidenceParams)
-  - [EvidenceType](./EvidenceType)
   - [Header](./Header)
   - [LastCommitInfo](./LastCommitInfo)
   - [PartSetHeader](./PartSetHeader)
   - [Proof](./Proof)
-  - [ProofOp](./ProofOp)
-  - [ProofOps](./ProofOps)
-  - [PublicKey](./PublicKey)
-  - [Snapshot](./Snapshot):
-    Used for state sync snapshots.
+  - [PubKey](./PubKey)
   - [Validator](./Validator)
   - [ValidatorParams](./ValidatorParams)
   - [ValidatorUpdate](./ValidatorUpdate)

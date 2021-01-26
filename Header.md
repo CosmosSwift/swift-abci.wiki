@@ -8,14 +8,6 @@ public struct Header: Codable
 
 `Codable`
 
-## Initializers
-
-### `init(version:chainID:height:time:lastBlockID:lastCommitHash:dataHash:validatorsHash:nextValidatorsHash:consensusHash:appHash:lastResultsHash:evidenceHash:proposerAddress:)`
-
-``` swift
-public init(version: Version = Version(), chainID: String, height: Int64 = 0, time: Date, lastBlockID: BlockID = BlockID(), lastCommitHash: Data = Data(), dataHash: Data = Data(), validatorsHash: Data = Data(), nextValidatorsHash: Data = Data(), consensusHash: Data = Data(), appHash: Data = Data(), lastResultsHash: Data = Data(), evidenceHash: Data = Data(), proposerAddress: Data = Data())
-```
-
 ## Properties
 
 ### `version`
