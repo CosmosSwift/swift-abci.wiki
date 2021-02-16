@@ -1,7 +1,7 @@
 # RequestQuery
 
 ``` swift
-public struct RequestQuery<Payload: DataConvertible>
+public struct RequestQuery<Payload>
 ```
 
 ## Inheritance
@@ -24,14 +24,6 @@ when not Data, the typed instance of the Payload\`.
 
 ``` swift
 let payload: Payload
-```
-
-### `data`
-
-Raw query bytes. Can be used with or in lieu of `path`.
-
-``` swift
-var data: Data
 ```
 
 ### `path`
