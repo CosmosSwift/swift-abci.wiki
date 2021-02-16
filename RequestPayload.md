@@ -1,12 +1,12 @@
 # RequestPayload
 
 ``` swift
-public protocol RequestPayload: Codable, DataConvertible
+public protocol RequestPayload: Codable
 ```
 
 ## Inheritance
 
-`Codable`, [`DataConvertible`](./DataConvertible)
+`Codable`
 
 ## Requirements
 
