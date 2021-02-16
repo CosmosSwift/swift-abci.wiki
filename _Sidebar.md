@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [ABCIProcessor](./ABCIProcessor)
+  - [ABCI\_REST](./ABCI_REST)
   - [BlockID](./BlockID)
   - [BlockParams](./BlockParams)
   - [CheckTxType](./CheckTxType)

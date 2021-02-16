@@ -78,6 +78,7 @@
   - [VoteInfo](./VoteInfo)
   - [NIOABCIChannelHandler](./NIOABCIChannelHandler)
   - [NIOABCIServer](./NIOABCIServer)
+  - [ABCI\_REST](./ABCI_REST)
   - [ErrorWrapper](./ErrorWrapper)
   - [Method](./Method)
   - [RESTRequestError](./RESTRequestError)
