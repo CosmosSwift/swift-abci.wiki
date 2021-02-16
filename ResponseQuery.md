@@ -108,11 +108,3 @@ Namespace for the `code`.
 ``` swift
 var codespace: String
 ```
-
-### `value`
-
-The value of the matching data.
-
-``` swift
-var value: Data?
-```
