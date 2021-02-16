@@ -4,6 +4,14 @@
 public struct RequestBeginBlock
 ```
 
+## Initializers
+
+### `init(hash:header:lastCommitInfo:byzantineValidators:)`
+
+``` swift
+public init(hash: Data, header: Header, lastCommitInfo: LastCommitInfo, byzantineValidators: [Evidence])
+```
+
 ## Properties
 
 ### `hash`

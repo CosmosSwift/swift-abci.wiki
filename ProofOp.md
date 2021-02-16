@@ -1,8 +1,12 @@
 # ProofOp
 
 ``` swift
-public struct ProofOp
+public struct ProofOp: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

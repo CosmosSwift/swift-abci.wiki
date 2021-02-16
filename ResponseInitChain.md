@@ -60,5 +60,5 @@ let consensusParams: ConsensusParams
 Initial validator set.
 
 ``` swift
-let validators: [ValidatorUpdate]
+var validators: [ValidatorUpdate]
 ```

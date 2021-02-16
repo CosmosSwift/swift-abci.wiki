@@ -4,6 +4,14 @@
 public struct RequestInfo
 ```
 
+## Initializers
+
+### `init(version:blockVersion:p2pVersion:)`
+
+``` swift
+public init(version: String, blockVersion: UInt64, p2pVersion: UInt64)
+```
+
 ## Properties
 
 ### `version`

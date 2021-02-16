@@ -18,6 +18,14 @@ If Tendermint is unable to retrieve the next chunk after some time
 and try a different one via `OfferSnapshot`. The application should be prepared
 to reset and accept it or abort as appropriate.
 
+## Initializers
+
+### `init(index:chunk:sender:)`
+
+``` swift
+public init(index: UInt32, chunk: Data, sender: String)
+```
+
 ## Properties
 
 ### `index`

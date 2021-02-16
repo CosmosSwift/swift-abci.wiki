@@ -4,6 +4,14 @@
 public struct RequestCheckTx
 ```
 
+## Initializers
+
+### `init(tx:type:)`
+
+``` swift
+public init(tx: Data, type: CheckTxType)
+```
+
 ## Properties
 
 ### `tx`

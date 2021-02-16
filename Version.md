@@ -10,10 +10,10 @@ public struct Version: Codable
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(block:app:)`
 
 ``` swift
-public init(_ block: UInt64 = 0, _ app: UInt64 = 0)
+public init(block: UInt64 = 0, app: UInt64 = 0)
 ```
 
 ## Properties

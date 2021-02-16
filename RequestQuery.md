@@ -1,17 +1,37 @@
 # RequestQuery
 
 ``` swift
-public struct RequestQuery
+public struct RequestQuery<Payload: DataConvertible>
+```
+
+## Inheritance
+
+`Codable`, [`RequestWrapper`](./RequestWrapper)
+
+## Initializers
+
+### `init(payload:path:height:prove:)`
+
+``` swift
+public init(payload: Payload, path: String, height: Int64, prove: Bool)
 ```
 
 ## Properties
+
+### `payload`
+
+when not Data, the typed instance of the Payload\`.
+
+``` swift
+let payload: Payload
+```
 
 ### `data`
 
 Raw query bytes. Can be used with or in lieu of `path`.
 
 ``` swift
-let data: Data
+var data: Data
 ```
 
 ### `path`
@@ -19,7 +39,7 @@ let data: Data
 Path of the request, like an HTTP GET path. Can be used with or in lieu of `data`.
 
 ``` swift
-var path: String
+let path: String
 ```
 
   - Apps MUST interpret `/store` as a query by key on the underlying store.
@@ -34,7 +54,7 @@ Note that this is the height of the block containing the application's Merkle ro
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-var height: Int64
+let height: Int64
 ```
 
 ### `prove`

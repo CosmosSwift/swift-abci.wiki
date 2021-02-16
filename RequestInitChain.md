@@ -4,6 +4,14 @@
 public struct RequestInitChain
 ```
 
+## Initializers
+
+### `init(time:chainID:consensusParams:validators:appStateBytes:)`
+
+``` swift
+public init(time: Date, chainID: String, consensusParams: ConsensusParams, validators: [ValidatorUpdate], appStateBytes: Data)
+```
+
 ## Properties
 
 ### `time`
@@ -35,7 +43,7 @@ let consensusParams: ConsensusParams
 Initial genesis validators, sorted by voting power.
 
 ``` swift
-let validators: [ValidatorUpdate]
+var validators: [ValidatorUpdate]
 ```
 
 ### `appStateBytes`

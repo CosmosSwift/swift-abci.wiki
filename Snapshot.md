@@ -33,3 +33,45 @@ When sent across the network, a snapshot message can be at most 4 MB.
   - chunks: The number of chunks in the snapshot. Must be at least 1 (even if empty).
   - hash: An arbitrary snapshot hash. Must be equal only for identical snapshots across nodes. Tendermint does not interpret the hash, it only compares them.
   - metadata: Arbitrary application metadata, for example chunk hashes or other verification data.
+
+## Properties
+
+### `height`
+
+The height at which the snapshot was taken (after commit).
+
+``` swift
+let height: UInt64
+```
+
+### `format`
+
+The application-specific snapshot format, allowing applications to version their snapshot data format and make backwards-incompatible changes. Tendermint does not interpret this.
+
+``` swift
+let format: UInt32
+```
+
+### `chunks`
+
+The number of chunks in the snapshot. Must be at least 1 (even if empty).
+
+``` swift
+let chunks: UInt32
+```
+
+### `hash`
+
+An arbitrary snapshot hash. Must be equal only for identical snapshots across nodes. Tendermint does not interpret the hash, it only compares them.
+
+``` swift
+let hash: Data
+```
+
+### `metadata`
+
+Arbitrary application metadata, for example chunk hashes or other verification data.
+
+``` swift
+let metadata: Data
+```

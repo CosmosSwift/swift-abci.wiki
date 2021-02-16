@@ -4,6 +4,14 @@
 public struct RequestOfferSnapshot
 ```
 
+## Initializers
+
+### `init(snapshot:appHash:)`
+
+``` swift
+public init(snapshot: Snapshot, appHash: Data)
+```
+
 ## Properties
 
 ### `snapshot`

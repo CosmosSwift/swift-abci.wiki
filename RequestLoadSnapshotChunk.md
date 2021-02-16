@@ -6,6 +6,14 @@ Used during state sync to retrieve snapshot chunks from peers.
 public struct RequestLoadSnapshotChunk
 ```
 
+## Initializers
+
+### `init(height:format:chunk:)`
+
+``` swift
+public init(height: UInt64, format: UInt32, chunk: UInt32)
+```
+
 ## Properties
 
 ### `height`

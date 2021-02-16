@@ -6,10 +6,10 @@ public struct LastCommitInfo
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(round:votes:)`
 
 ``` swift
-public init(_ round: Int32, _ votes: [VoteInfo])
+public init(round: Int32, votes: [VoteInfo])
 ```
 
 ## Properties

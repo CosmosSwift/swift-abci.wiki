@@ -4,6 +4,14 @@
 public struct RequestEndBlock
 ```
 
+## Initializers
+
+### `init(height:)`
+
+``` swift
+public init(height: Int64)
+```
+
 ## Properties
 
 ### `height`

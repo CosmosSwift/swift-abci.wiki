@@ -1,15 +1,15 @@
 # Validator
 
 ``` swift
-public class Validator
+public struct Validator
 ```
 
 ## Initializers
 
-### `init(_:_:)`
+### `init(address:power:)`
 
 ``` swift
-public init(_ address: Data, _ power: Int64)
+public init(address: Data, power: Int64)
 ```
 
 ## Properties

@@ -39,7 +39,7 @@ public func initChain(request: RequestInitChain) -> ResponseInitChain
 ### `query(request:)`
 
 ``` swift
-public func query(request: RequestQuery) -> ResponseQuery
+public func query(request: RequestQuery<Data>) -> ResponseQuery<Data>
 ```
 
 ### `beginBlock(request:)`
@@ -70,4 +70,28 @@ public func endBlock(request: RequestEndBlock) -> ResponseEndBlock
 
 ``` swift
 public func commit() -> ResponseCommit
+```
+
+### `listSnapshots()`
+
+``` swift
+public func listSnapshots() -> ResponseListSnapshots
+```
+
+### `offerSnapshot(request:)`
+
+``` swift
+public func offerSnapshot(request: RequestOfferSnapshot) -> ResponseOfferSnapshot
+```
+
+### `loadSnapshotChunk(request:)`
+
+``` swift
+public func loadSnapshotChunk(request: RequestLoadSnapshotChunk) -> ResponseLoadSnapshotChunk
+```
+
+### `applySnapshotChunk(request:)`
+
+``` swift
+public func applySnapshotChunk(request: RequestApplySnapshotChunk) -> ResponseApplySnapshotChunk
 ```
