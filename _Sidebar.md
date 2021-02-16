@@ -50,6 +50,7 @@
   - [ResponseOfferSnapshot](./ResponseOfferSnapshot)
   - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot.Result)
   - [ResponseQuery](./ResponseQuery)
+  - [ResponseResult](./ResponseResult)
   - [Snapshot](./Snapshot)
   - [Store](./Store)
   - [Store.Transaction](./Store.Transaction)

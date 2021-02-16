@@ -81,6 +81,7 @@
   - [ErrorWrapper](./ErrorWrapper)
   - [Method](./Method)
   - [RESTRequestError](./RESTRequestError)
+  - [ResponseResult](./ResponseResult)
   - [ABCIProcessor](./ABCIProcessor)
   - [Store](./Store)
   - [Store.Transaction](./Store_Transaction)
