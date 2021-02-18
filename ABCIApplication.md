@@ -166,7 +166,7 @@ They will not be broadcasted to other nodes or included in a proposal block.
 Executes transactions in full.
 
 ``` swift
-func deliverTx(request: RequestDeliverTx) -> ResponseDeliverTx
+func deliverTx(request: RequestDeliverTx<Data>) -> ResponseDeliverTx<Data>
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.

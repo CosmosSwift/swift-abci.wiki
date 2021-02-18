@@ -1,23 +1,25 @@
 # RequestDeliverTx
 
 ``` swift
-public struct RequestDeliverTx
+public struct RequestDeliverTx<Payload>
 ```
+
+## Inheritance
+
+`Codable`, [`RequestWrapper`](./RequestWrapper)
 
 ## Initializers
 
-### `init(tx:)`
+### `init(payload:)`
 
 ``` swift
-public init(tx: Data)
+public init(payload: Payload)
 ```
 
 ## Properties
 
-### `tx`
-
-The request transaction bytes.
+### `payload`
 
 ``` swift
-let tx: Data
+let payload: Payload
 ```
