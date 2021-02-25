@@ -3,14 +3,10 @@
 Executes transactions in full.
 
 ``` swift
-public struct ResponseDeliverTx<Payload>
+public struct ResponseDeliverTx
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.
-
-## Inheritance
-
-`Codable`, [`ResponseWrapper`](./ResponseWrapper)
 
 ## Initializers
 
@@ -19,7 +15,7 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 Executes transactions in full.
 
 ``` swift
-public init(code: UInt32 = 0, data: Payload? = nil, log: String = "", info: String = "", gasWanted: Int64 = 0, gasUsed: Int64 = 0, events: [Event] = [], codespace: String = "")
+public init(code: UInt32 = 0, data: Data = Data(), log: String = "", info: String = "", gasWanted: Int64 = 0, gasUsed: Int64 = 0, events: [Event] = [], codespace: String = "")
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.
@@ -37,18 +33,20 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 
 ## Properties
 
-### `payload`
-
-``` swift
-let payload: Payload?
-```
-
 ### `code`
 
 Response code. Code `0` expresses success, anything else expresses failure.
 
 ``` swift
 let code: UInt32
+```
+
+### `data`
+
+Result bytes, if any.
+
+``` swift
+let data: Data
 ```
 
 ### `log`

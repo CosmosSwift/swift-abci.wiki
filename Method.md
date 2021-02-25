@@ -15,9 +15,3 @@ public enum Method
 ``` swift
 case abci_query
 ```
-
-### `tx`
-
-``` swift
-case tx
-```
