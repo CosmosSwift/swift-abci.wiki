@@ -6,7 +6,7 @@ public struct BlockchainParameters: RequestParameters
 
 ## Inheritance
 
-`RequestParameters`
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 

@@ -1,7 +1,7 @@
 # RESTRequest
 
 ``` swift
-public struct RESTRequest<Payload: RequestPayload>: Codable
+public struct RESTRequest<Parameters: RequestParameters>
 ```
 
 ## Inheritance
@@ -10,36 +10,10 @@ public struct RESTRequest<Payload: RequestPayload>: Codable
 
 ## Initializers
 
-### `init(request:id:)`
-
-``` swift
-public init<Request: RequestWrapper>(request: Request, id: Int)
-```
-
 ### `init(from:)`
 
 ``` swift
 public init(from decoder: Decoder) throws
-```
-
-## Properties
-
-### `id`
-
-``` swift
-let id: Int
-```
-
-### `method`
-
-``` swift
-var method: Method
-```
-
-### `params`
-
-``` swift
-let params: RequestWrapper
 ```
 
 ## Methods

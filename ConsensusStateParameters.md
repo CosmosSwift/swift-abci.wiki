@@ -6,7 +6,7 @@ public struct ConsensusStateParameters: RequestParameters
 
 ## Inheritance
 
-`RequestParameters`
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 

@@ -6,7 +6,7 @@ public struct BlockParameters: RequestParameters
 
 ## Inheritance
 
-`RequestParameters`
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 

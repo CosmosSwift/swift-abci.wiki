@@ -6,7 +6,7 @@ public struct UnsubscribeParameters: RequestParameters
 
 ## Inheritance
 
-`RequestParameters`
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 

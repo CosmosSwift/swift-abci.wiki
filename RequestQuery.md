@@ -1,27 +1,27 @@
 # RequestQuery
 
 ``` swift
-public struct RequestQuery<Payload>
+public struct RequestQuery<Payload: Codable>
 ```
 
 ## Inheritance
 
-`Codable`, `RequestParameters`, [`RequestWrapper`](./RequestWrapper)
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 
 ### `ResponsePayload`
 
 ``` swift
-public typealias ResponsePayload = ABCIQueryResponse
+public typealias ResponsePayload = ResponseQuery
 ```
 
 ## Initializers
 
-### `init(payload:path:height:prove:)`
+### `init(data:path:height:prove:)`
 
 ``` swift
-public init(payload: Payload, path: String, height: Int64, prove: Bool)
+public init(data: Payload, path: String, height: Int64, prove: Bool)
 ```
 
 ### `init(from:)`
@@ -32,12 +32,12 @@ public init(from decoder: Decoder) throws
 
 ## Properties
 
-### `payload`
+### `data`
 
 when not Data, the typed instance of the Payload\`.
 
 ``` swift
-let payload: Payload
+let data: Payload
 ```
 
 ### `path`

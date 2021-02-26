@@ -6,7 +6,7 @@ public struct BroadcastTransactionCommitParameters: RequestParameters
 
 ## Inheritance
 
-`RequestParameters`
+[`RequestParameters`](./RequestParameters)
 
 ## Nested Type Aliases
 

@@ -1,7 +1,7 @@
 # RESTResponse
 
 ``` swift
-public struct RESTResponse<Payload: RequestPayload>: Codable
+public struct RESTResponse<Payload: RequestParameters>: Codable
 ```
 
 ## Inheritance

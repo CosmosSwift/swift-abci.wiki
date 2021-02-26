@@ -10,7 +10,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 
 ## Inheritance
 
-`Codable`, [`ResponseWrapper`](./ResponseWrapper)
+`Codable`
 
 ## Initializers
 

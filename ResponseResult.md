@@ -1,7 +1,7 @@
 # ResponseResult
 
 ``` swift
-public enum ResponseResult<Payload: RequestPayload>
+public enum ResponseResult<Payload: RequestParameters>
 ```
 
 ## Inheritance
