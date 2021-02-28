@@ -8,26 +8,12 @@ public struct RequestQuery<Payload: Codable>
 
 [`RequestParameters`](./RequestParameters)
 
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = ResponseQuery
-```
-
 ## Initializers
 
 ### `init(data:path:height:prove:)`
 
 ``` swift
 public init(data: Payload, path: String, height: Int64, prove: Bool)
-```
-
-### `init(from:)`
-
-``` swift
-public init(from decoder: Decoder) throws
 ```
 
 ## Properties
@@ -69,12 +55,4 @@ Return Merkle proof with response, if possible.
 
 ``` swift
 let prove: Bool
-```
-
-## Methods
-
-### `encode(to:)`
-
-``` swift
-public func encode(to encoder: Encoder) throws
 ```

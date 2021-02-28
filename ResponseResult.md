@@ -21,7 +21,7 @@ public init(from decoder: Decoder) throws
 ### `response`
 
 ``` swift
-case response(_ payload: ResponseWrapper)
+case response(_ payload: Payload.ResponsePayload)
 ```
 
 ### `error`
