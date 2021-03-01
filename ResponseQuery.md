@@ -8,6 +8,10 @@ public struct ResponseQuery<Payload>
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
 
+## Inheritance
+
+`Codable`
+
 ## Initializers
 
 ### `init(code:log:info:index:key:value:proofOps:height:codespace:)`

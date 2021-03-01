@@ -1,7 +1,7 @@
 # ResponseResult
 
 ``` swift
-public enum ResponseResult<Payload: RequestParameters>
+public enum ResponseResult<Parameters: RequestParameters>
 ```
 
 ## Inheritance
@@ -21,7 +21,7 @@ public init(from decoder: Decoder) throws
 ### `response`
 
 ``` swift
-case response(_ payload: Payload.ResponsePayload)
+case response(_ response: ResponseWrapper)
 ```
 
 ### `error`
