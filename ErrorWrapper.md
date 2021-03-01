@@ -1,9 +1,9 @@
 # ErrorWrapper
 
 ``` swift
-public struct ErrorWrapper: Codable
+public struct ErrorWrapper: Error, Codable
 ```
 
 ## Inheritance
 
-`Codable`
+`Codable`, `Error`

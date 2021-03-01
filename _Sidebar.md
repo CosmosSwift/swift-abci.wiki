@@ -88,7 +88,6 @@
   - [ResponseOfferSnapshot](./ResponseOfferSnapshot)
   - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot.Result)
   - [ResponseQuery](./ResponseQuery)
-  - [ResponseResult](./ResponseResult)
   - [Snapshot](./Snapshot)
   - [StatusParameters](./StatusParameters)
   - [StatusResponse](./StatusResponse)

@@ -83,7 +83,6 @@
   - [RESTRequestError](./RESTRequestError)
   - [RESTRequest](./RESTRequest)
   - [RESTResponse](./RESTResponse)
-  - [ResponseResult](./ResponseResult)
   - [ABCIInfoParameters](./ABCIInfoParameters)
   - [ABCIInfoResponse](./ABCIInfoResponse)
   - [BlockParameters](./BlockParameters)
