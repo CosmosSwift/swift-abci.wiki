@@ -1,12 +1,12 @@
 # ValidatorsParameters
 
 ``` swift
-public struct ValidatorsParameters: RequestParameters
+public struct ValidatorsParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
+`Codable`
 
 ## Nested Type Aliases
 

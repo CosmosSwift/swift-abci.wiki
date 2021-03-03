@@ -1,17 +1,9 @@
 # BroadcastEvidenceParameters
 
 ``` swift
-public struct BroadcastEvidenceParameters: RequestParameters
+public struct BroadcastEvidenceParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = BroadcastEvidenceResponse
-```
+`Codable`

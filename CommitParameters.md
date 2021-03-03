@@ -1,17 +1,9 @@
 # CommitParameters
 
 ``` swift
-public struct CommitParameters: RequestParameters
+public struct CommitParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = CommitResponse
-```
+`Codable`

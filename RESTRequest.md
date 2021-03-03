@@ -1,7 +1,7 @@
 # RESTRequest
 
 ``` swift
-public struct RESTRequest<Parameters: RequestParameters>
+public struct RESTRequest<Parameters: Codable>
 ```
 
 ## Inheritance

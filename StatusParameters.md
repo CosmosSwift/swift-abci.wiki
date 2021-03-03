@@ -1,17 +1,9 @@
 # StatusParameters
 
 ``` swift
-public struct StatusParameters: RequestParameters
+public struct StatusParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = StatusResponse
-```
+`Codable`

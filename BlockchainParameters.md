@@ -1,17 +1,9 @@
 # BlockchainParameters
 
 ``` swift
-public struct BlockchainParameters: RequestParameters
+public struct BlockchainParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = BlockchainResponse
-```
+`Codable`

@@ -1,17 +1,9 @@
 # TransactionSearchParameters
 
 ``` swift
-public struct TransactionSearchParameters: RequestParameters
+public struct TransactionSearchParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = TransactionSearchResponse
-```
+`Codable`

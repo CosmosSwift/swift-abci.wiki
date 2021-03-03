@@ -1,17 +1,9 @@
 # UnconfirmedTransactionsParameters
 
 ``` swift
-public struct UnconfirmedTransactionsParameters: RequestParameters
+public struct UnconfirmedTransactionsParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = UnconfirmedTransactionsResponse
-```
+`Codable`

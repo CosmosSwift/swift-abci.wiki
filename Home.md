@@ -142,9 +142,7 @@
 
 # Protocols
 
-  - [RequestParameters](./RequestParameters)
   - [RequestWrapper](./RequestWrapper)
-  - [ResponseWrapper](./ResponseWrapper)
   - [ABCIApplication](./ABCIApplication):
     ABCI apps should comply to the following protocol.
   - [ABCIServer](./ABCIServer)

@@ -1,17 +1,9 @@
 # BroadcastTransactionAsyncParameters
 
 ``` swift
-public struct BroadcastTransactionAsyncParameters: RequestParameters
+public struct BroadcastTransactionAsyncParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = BroadcastTransactionAsyncResponse
-```
+`Codable`

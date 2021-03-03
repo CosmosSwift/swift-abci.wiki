@@ -1,17 +1,9 @@
 # ABCIInfoParameters
 
 ``` swift
-public struct ABCIInfoParameters: RequestParameters
+public struct ABCIInfoParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = ABCIInfoResponse
-```
+`Codable`

@@ -1,17 +1,9 @@
 # ConsensusParametersParameters
 
 ``` swift
-public struct ConsensusParametersParameters: RequestParameters
+public struct ConsensusParametersParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = ConsensusParametersResponse
-```
+`Codable`

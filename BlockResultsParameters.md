@@ -1,17 +1,9 @@
 # BlockResultsParameters
 
 ``` swift
-public struct BlockResultsParameters: RequestParameters
+public struct BlockResultsParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = BlockResultsResponse
-```
+`Codable`

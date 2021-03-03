@@ -1,17 +1,9 @@
 # NetInfoParameters
 
 ``` swift
-public struct NetInfoParameters: RequestParameters
+public struct NetInfoParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = NetInfoResponse
-```
+`Codable`

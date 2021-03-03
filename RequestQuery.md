@@ -1,12 +1,12 @@
 # RequestQuery
 
 ``` swift
-public struct RequestQuery<Payload: Codable>
+public struct RequestQuery<Payload>
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
+`Codable`
 
 ## Initializers
 

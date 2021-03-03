@@ -121,8 +121,6 @@
   - [ABCIApplication](./ABCIApplication)
   - [ABCIServer](./ABCIServer)
   - [DataConvertible](./DataConvertible)
-  - [RequestParameters](./RequestParameters)
   - [RequestWrapper](./RequestWrapper)
-  - [ResponseWrapper](./ResponseWrapper)
 
 </details>

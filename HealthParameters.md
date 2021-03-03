@@ -1,17 +1,9 @@
 # HealthParameters
 
 ``` swift
-public struct HealthParameters: RequestParameters
+public struct HealthParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = HealthResponse
-```
+`Codable`

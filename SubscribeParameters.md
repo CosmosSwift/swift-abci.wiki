@@ -1,17 +1,9 @@
 # SubscribeParameters
 
 ``` swift
-public struct SubscribeParameters: RequestParameters
+public struct SubscribeParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = SubscribeResponse
-```
+`Codable`

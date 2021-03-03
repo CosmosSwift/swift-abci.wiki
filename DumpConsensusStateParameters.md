@@ -1,17 +1,9 @@
 # DumpConsensusStateParameters
 
 ``` swift
-public struct DumpConsensusStateParameters: RequestParameters
+public struct DumpConsensusStateParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = DumpConsensusStateResponse
-```
+`Codable`

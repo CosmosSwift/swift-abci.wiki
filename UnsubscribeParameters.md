@@ -1,17 +1,9 @@
 # UnsubscribeParameters
 
 ``` swift
-public struct UnsubscribeParameters: RequestParameters
+public struct UnsubscribeParameters: Codable
 ```
 
 ## Inheritance
 
-[`RequestParameters`](./RequestParameters)
-
-## Nested Type Aliases
-
-### `ResponsePayload`
-
-``` swift
-public typealias ResponsePayload = UnsubscribeResponse
-```
+`Codable`
