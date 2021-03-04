@@ -80,6 +80,7 @@
   - [NIOABCIServer](./NIOABCIServer)
   - [ABCI\_REST](./ABCI_REST)
   - [ErrorWrapper](./ErrorWrapper)
+  - [RESTClient](./RESTClient)
   - [RESTRequestError](./RESTRequestError)
   - [RESTRequest](./RESTRequest)
   - [RESTResponse](./RESTResponse)
@@ -107,19 +108,12 @@
   - [CommitResponse](./CommitResponse)
   - [ConsensusParametersParameters](./ConsensusParametersParameters)
   - [ConsensusParametersResponse](./ConsensusParametersResponse)
-  - [ConsensusStateParameters](./ConsensusStateParameters)
   - [ConsensusStateResponse](./ConsensusStateResponse)
-  - [DumpConsensusStateParameters](./DumpConsensusStateParameters)
   - [DumpConsensusStateResponse](./DumpConsensusStateResponse)
-  - [GenesisParameters](./GenesisParameters)
   - [GenesisResponse](./GenesisResponse)
-  - [HealthParameters](./HealthParameters)
   - [HealthResponse](./HealthResponse)
-  - [NetInfoParameters](./NetInfoParameters)
   - [NetInfoResponse](./NetInfoResponse)
-  - [NumUnconfirmedTransactionsParameters](./NumUnconfirmedTransactionsParameters)
   - [NumUnconfirmedTransactionsResponse](./NumUnconfirmedTransactionsResponse)
-  - [StatusParameters](./StatusParameters)
   - [StatusResponse](./StatusResponse)
   - [SubscribeParameters](./SubscribeParameters)
   - [SubscribeResponse](./SubscribeResponse)
@@ -131,7 +125,6 @@
   - [UnconfirmedTransactionsResponse](./UnconfirmedTransactionsResponse)
   - [UnsubscribeParameters](./UnsubscribeParameters)
   - [UnsubscribeResponse](./UnsubscribeResponse)
-  - [UnsubscribeAllParameters](./UnsubscribeAllParameters)
   - [UnsubscribeAllResponse](./UnsubscribeAllResponse)
   - [ValidatorsParameters](./ValidatorsParameters)
   - [ValidatorsResponse](./ValidatorsResponse)
@@ -142,7 +135,6 @@
 
 # Protocols
 
-  - [RequestWrapper](./RequestWrapper)
   - [ABCIApplication](./ABCIApplication):
     ABCI apps should comply to the following protocol.
   - [ABCIServer](./ABCIServer)
