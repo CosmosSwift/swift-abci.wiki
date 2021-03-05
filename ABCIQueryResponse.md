@@ -1,7 +1,7 @@
 # ABCIQueryResponse
 
 ``` swift
-public struct ABCIQueryResponse: Codable
+public struct ABCIQueryResponse<Payload>: Codable
 ```
 
 ## Inheritance

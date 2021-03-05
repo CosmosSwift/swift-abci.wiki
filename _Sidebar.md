@@ -1,9 +1,10 @@
 <details>
 <summary>Types</summary>
 
-  - [ABCIInfoParameters](./ABCIInfoParameters)
   - [ABCIInfoResponse](./ABCIInfoResponse)
   - [ABCIProcessor](./ABCIProcessor)
+  - [ABCIQueryParameters](./ABCIQueryParameters)
+  - [ABCIQueryResponse](./ABCIQueryResponse)
   - [ABCI\_REST](./ABCI_REST)
   - [BlockByHashParameters](./BlockByHashParameters)
   - [BlockByHashResponse](./BlockByHashResponse)
