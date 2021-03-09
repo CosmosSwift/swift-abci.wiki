@@ -4,10 +4,6 @@
 public struct RequestQuery<Payload>
 ```
 
-## Inheritance
-
-`Codable`
-
 ## Initializers
 
 ### `init(data:path:height:prove:)`

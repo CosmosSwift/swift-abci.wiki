@@ -3,10 +3,14 @@
 Executes transactions in full.
 
 ``` swift
-public struct ResponseDeliverTx
+public struct ResponseDeliverTx: Codable
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 

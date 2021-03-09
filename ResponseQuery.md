@@ -3,7 +3,7 @@
 Queries data from the application at current or past height.
 
 ``` swift
-public struct ResponseQuery<Payload>
+public struct ResponseQuery<Payload: Codable>: Codable
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -37,12 +37,6 @@ A Merkle proof may be returned with a self-describing `type` property to support
   - codespace: Namespace for the `code`. Defaults to an empty string.
 
 ## Properties
-
-### `payload`
-
-``` swift
-let payload: Payload?
-```
 
 ### `code`
 
@@ -84,6 +78,12 @@ The key of the matching data.
 var key: Data?
 ```
 
+### `value`
+
+``` swift
+var value: Payload?
+```
+
 ### `proofOps`
 
 Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`.
@@ -107,4 +107,12 @@ Namespace for the `code`.
 
 ``` swift
 var codespace: String
+```
+
+## Methods
+
+### `mapPayload(_:)`
+
+``` swift
+public func mapPayload<T: Codable>(_ f: (Payload) throws -> T) rethrows -> ResponseQuery<T>
 ```

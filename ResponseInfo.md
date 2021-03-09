@@ -3,7 +3,7 @@
 Returns information about the application state.
 
 ``` swift
-public struct ResponseInfo
+public struct ResponseInfo: Codable
 ```
 
 Used to sync Tendermint with the application during a handshake that happens on startup.
@@ -18,6 +18,10 @@ NOTICE:
 
   - Tendermint expects `lastBlockAppHash` and `lastBlockHeight` to be updated during `Commit`,
     ensuring that `Commit` is never called twice for the same block height.
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 
