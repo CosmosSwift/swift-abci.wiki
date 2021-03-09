@@ -10,10 +10,10 @@ public struct EventAttribute: Codable
 
 ## Initializers
 
-### `init(key:value:index:)`
+### `init(key:value:)`
 
 ``` swift
-public init(key: Data, value: Data, index: Bool)
+public init(key: Data, value: Data)
 ```
 
 ## Properties
@@ -28,10 +28,4 @@ let key: Data
 
 ``` swift
 let value: Data
-```
-
-### `index`
-
-``` swift
-let index: Bool
 ```
