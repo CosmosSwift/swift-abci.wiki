@@ -9,8 +9,12 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 They will not be broadcasted to other nodes or included in a proposal block.
 
 ``` swift
-public struct ResponseCheckTx
+public struct ResponseCheckTx: Codable
 ```
+
+## Inheritance
+
+`Codable`
 
 ## Initializers
 
