@@ -6,10 +6,10 @@ public struct RequestQuery<Payload>
 
 ## Initializers
 
-### `init(data:path:height:prove:)`
+### `init(path:data:height:prove:)`
 
 ``` swift
-public init(data: Payload, path: String, height: Int64, prove: Bool)
+public init(path: String, data: Payload, height: Int64? = nil, prove: Bool = false)
 ```
 
 ## Properties
