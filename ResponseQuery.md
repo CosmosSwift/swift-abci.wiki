@@ -19,7 +19,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Queries data from the application at current or past height.
 
 ``` swift
-public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data? = Data(), value: Payload? = nil, proofOps: ProofOps = ProofOps(), height: Int64 = 0, codespace: String = "")
+public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Payload, proofOps: ProofOps = ProofOps(), height: Int64 = 0, codespace: String = "")
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -75,13 +75,13 @@ var index: Int64
 The key of the matching data.
 
 ``` swift
-var key: Data?
+var key: Data
 ```
 
 ### `value`
 
 ``` swift
-var value: Payload?
+var value: Payload
 ```
 
 ### `proofOps`
