@@ -9,7 +9,7 @@ public struct RequestQuery<Payload>
 ### `init(path:data:height:prove:)`
 
 ``` swift
-public init(path: String, data: Payload, height: Int64? = nil, prove: Bool = false)
+public init(path: String, data: Payload, height: Height = Height(0), prove: Bool = false)
 ```
 
 ## Properties
@@ -42,7 +42,7 @@ Note that this is the height of the block containing the application's Merkle ro
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-let height: Int64
+let height: Height
 ```
 
 ### `prove`
