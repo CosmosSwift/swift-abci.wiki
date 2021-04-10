@@ -50,6 +50,7 @@
   - [Snapshot](./Snapshot)
   - [Store](./Store)
   - [Store.Transaction](./Store.Transaction)
+  - [StringRepresentedInt](./StringRepresentedInt)
   - [Validator](./Validator)
   - [ValidatorParams](./ValidatorParams)
   - [ValidatorUpdate](./ValidatorUpdate)
@@ -64,5 +65,13 @@
   - [ABCIApplication](./ABCIApplication)
   - [ABCIServer](./ABCIServer)
   - [DataConvertible](./DataConvertible)
+
+</details>
+
+<details>
+<summary>Global Typealiases</summary>
+
+  - [Gas](./Gas)
+  - [Height](./Height)
 
 </details>

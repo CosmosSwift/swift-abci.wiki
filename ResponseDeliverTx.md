@@ -35,6 +35,12 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
   - events: Type and Key-Value events for indexing transactions (eg. by account). Defaults to an empty array.
   - codespace: Namespace for the `code`. Defaults to an empty string.
 
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
 ## Properties
 
 ### `code`

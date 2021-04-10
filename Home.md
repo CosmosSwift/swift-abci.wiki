@@ -53,6 +53,7 @@
   - [RequestQuery](./RequestQuery)
   - [ResponseQuery](./ResponseQuery):
     Queries data from the application at current or past height.
+  - [StringRepresentedInt](./StringRepresentedInt)
   - [BlockID](./BlockID)
   - [BlockParams](./BlockParams)
   - [CheckTxType](./CheckTxType)
@@ -89,3 +90,8 @@
     ABCI apps should comply to the following protocol.
   - [ABCIServer](./ABCIServer)
   - [DataConvertible](./DataConvertible)
+
+# Global Typealiases
+
+  - [Height](./Height)
+  - [Gas](./Gas)
