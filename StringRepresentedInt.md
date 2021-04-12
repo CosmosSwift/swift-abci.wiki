@@ -6,7 +6,7 @@ public struct StringRepresentedInt<IntegerType: FixedWidthInteger>: Hashable, Eq
 
 ## Inheritance
 
-`Codable`, `Comparable`, `CustomStringConvertible`, `Equatable`, `Hashable`
+`Codable`, `Comparable`, `CustomStringConvertible`, `Equatable`, `ExpressibleByIntegerLiteral`, `Hashable`
 
 ## Initializers
 
