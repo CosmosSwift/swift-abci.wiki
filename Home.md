@@ -53,7 +53,7 @@
   - [RequestQuery](./RequestQuery)
   - [ResponseQuery](./ResponseQuery):
     Queries data from the application at current or past height.
-  - [StringRepresentedInt](./StringRepresentedInt)
+  - [IntToStringCoder](./IntToStringCoder)
   - [BlockID](./BlockID)
   - [BlockParams](./BlockParams)
   - [CheckTxType](./CheckTxType)
@@ -93,5 +93,5 @@
 
 # Global Typealiases
 
-  - [Height](./Height)
-  - [Gas](./Gas)
+  - [StringBackedInt](./StringBackedInt)
+  - [OptionalStringBackedInt](./OptionalStringBackedInt)

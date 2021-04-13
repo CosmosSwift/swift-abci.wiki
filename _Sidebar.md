@@ -12,6 +12,7 @@
   - [EvidenceParams](./EvidenceParams)
   - [EvidenceType](./EvidenceType)
   - [Header](./Header)
+  - [IntToStringCoder](./IntToStringCoder)
   - [KeyValueStoreApp](./KeyValueStoreApp)
   - [LastCommitInfo](./LastCommitInfo)
   - [NIOABCIChannelHandler](./NIOABCIChannelHandler)
@@ -50,7 +51,6 @@
   - [Snapshot](./Snapshot)
   - [Store](./Store)
   - [Store.Transaction](./Store.Transaction)
-  - [StringRepresentedInt](./StringRepresentedInt)
   - [Validator](./Validator)
   - [ValidatorParams](./ValidatorParams)
   - [ValidatorUpdate](./ValidatorUpdate)
@@ -71,7 +71,7 @@
 <details>
 <summary>Global Typealiases</summary>
 
-  - [Gas](./Gas)
-  - [Height](./Height)
+  - [OptionalStringBackedInt](./OptionalStringBackedInt)
+  - [StringBackedInt](./StringBackedInt)
 
 </details>

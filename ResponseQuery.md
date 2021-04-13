@@ -19,7 +19,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Queries data from the application at current or past height.
 
 ``` swift
-public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Payload, proofOps: ProofOps = ProofOps(), height: Height = Height(0), codespace: String = "")
+public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data = Data(), value: Payload, proofOps: ProofOps = ProofOps(), height: Int64? = nil, codespace: String = "")
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -67,7 +67,7 @@ var info: String
 The index of the key in the tree.
 
 ``` swift
-var index: StringRepresentedInt<Int64>
+var index: Int64
 ```
 
 ### `key`
@@ -98,7 +98,7 @@ The block height from which data was derived. Note that this is the height of th
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-var height: Height
+var height: Int64
 ```
 
 ### `codespace`
