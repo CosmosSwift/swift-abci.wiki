@@ -1,7 +1,7 @@
 # BlockID
 
 ``` swift
-public struct BlockID: Codable
+public struct BlockID: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct BlockID: Codable
 ### `init(hash:parts:)`
 
 ``` swift
-public init(hash: Data = Data(), parts: PartSetHeader = PartSetHeader())
+public init(hash: Data = Data(), parts: PartSetHeader = PartSetHeader()) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(hash: Data = Data(), parts: PartSetHeader = PartSetHeader())
 ### `hash`
 
 ``` swift
-let hash: Data
+public let hash: Data
 ```
 
 ### `parts`
 
 ``` swift
-let parts: PartSetHeader
+public let parts: PartSetHeader
 ```

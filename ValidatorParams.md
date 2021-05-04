@@ -1,7 +1,7 @@
 # ValidatorParams
 
 ``` swift
-public struct ValidatorParams: Codable
+public struct ValidatorParams: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ValidatorParams: Codable
 ### `init(pubKeyTypes:)`
 
 ``` swift
-public init(pubKeyTypes: [String] = ["ed25519"])
+public init(pubKeyTypes: [String] = ["ed25519"]) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(pubKeyTypes: [String] = ["ed25519"])
 ### `pubKeyTypes`
 
 ``` swift
-let pubKeyTypes: [String]
+public let pubKeyTypes: [String]
 ```

@@ -1,7 +1,7 @@
 # PublicKey
 
 ``` swift
-public enum PublicKey
+public enum PublicKey 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public enum PublicKey
 ### `ed25519`
 
 ``` swift
-case ed25519(: Data)
+case ed25519(Data)
 ```
 
 ### `secp256K1`
 
 ``` swift
-case secp256K1(: Data)
+case secp256K1(Data)
 ```
 
 ### `none`
@@ -28,10 +28,10 @@ case secp256K1(: Data)
 case none
 ```
 
-## Methods
+## Operators
 
-### `==(lhs:rhs:)`
+### `==`
 
 ``` swift
-public static func ==(lhs: PublicKey, rhs: PublicKey) -> Bool
+public static func == (lhs: PublicKey, rhs: PublicKey) -> Bool 
 ```

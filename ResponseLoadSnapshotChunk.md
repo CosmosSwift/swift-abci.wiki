@@ -3,7 +3,7 @@
 Used during state sync to retrieve snapshot chunks from peers.
 
 ``` swift
-public struct ResponseLoadSnapshotChunk
+public struct ResponseLoadSnapshotChunk 
 ```
 
 ## Initializers
@@ -13,7 +13,7 @@ public struct ResponseLoadSnapshotChunk
 Used during state sync to retrieve snapshot chunks from peers.
 
 ``` swift
-public init(chunk: Data = Data())
+public init(chunk: Data = Data()) 
 ```
 
 #### Parameters
@@ -28,5 +28,5 @@ The binary chunk contents, in an arbitray format.
 Chunk messages cannot be larger than 16 MB including metadata, so 10 MB is a good starting point.
 
 ``` swift
-let chunk: Data
+public let chunk: Data
 ```

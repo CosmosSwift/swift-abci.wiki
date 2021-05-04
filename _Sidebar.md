@@ -75,3 +75,13 @@
   - [StringBackedInt](./StringBackedInt)
 
 </details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Data](./Data)
+  - [String](./String)
+  - [SwiftProtobuf.Google\_Protobuf\_Duration](./SwiftProtobuf.Google_Protobuf_Duration)
+  - [TimeInterval](./TimeInterval)
+
+</details>

@@ -3,7 +3,7 @@
 Returns information about the application state.
 
 ``` swift
-public struct ResponseInfo: Codable
+public struct ResponseInfo: Codable 
 ```
 
 Used to sync Tendermint with the application during a handshake that happens on startup.
@@ -30,7 +30,13 @@ NOTICE:
 Returns information about the application state.
 
 ``` swift
-public init(data: String = "", version: String = "", appVersion: UInt64 = 0, lastBlockHeight: Int64 = 0, lastBlockAppHash: Data = Data())
+public init(
+        data: String = "",
+        version: String = "",
+        appVersion: UInt64 = 0,
+        lastBlockHeight: Int64 = 0,
+        lastBlockAppHash: Data = Data()
+    ) 
 ```
 
 Used to sync Tendermint with the application during a handshake that happens on startup.
@@ -59,29 +65,29 @@ NOTICE:
 ### `data`
 
 ``` swift
-let data: String
+public let data: String
 ```
 
 ### `version`
 
 ``` swift
-let version: String
+public let version: String
 ```
 
 ### `appVersion`
 
 ``` swift
-let appVersion: UInt64
+public let appVersion: UInt64
 ```
 
 ### `lastBlockHeight`
 
 ``` swift
-let lastBlockHeight: Int64
+public let lastBlockHeight: Int64
 ```
 
 ### `lastBlockAppHash`
 
 ``` swift
-let lastBlockAppHash: Data
+public let lastBlockAppHash: Data
 ```

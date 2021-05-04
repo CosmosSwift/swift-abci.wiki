@@ -1,7 +1,7 @@
 # BlockParams
 
 ``` swift
-public struct BlockParams: Codable
+public struct BlockParams: Codable 
 ```
 
 ## Inheritance
@@ -15,7 +15,10 @@ public struct BlockParams: Codable
 Initializes a instance of `BlockParams`
 
 ``` swift
-public init(maxBytes: Int64 = 22_020_096, maxGas: Int64 = -1)
+public init(
+        maxBytes: Int64 = 22_020_096,
+        maxGas: Int64 = -1
+    ) 
 ```
 
 #### Parameters
@@ -30,7 +33,7 @@ public init(maxBytes: Int64 = 22_020_096, maxGas: Int64 = -1)
 Maximum size of a block, in bytes.
 
 ``` swift
-let maxBytes: Int64
+public let maxBytes: Int64
 ```
 
 Note: Must be greater than zero.
@@ -40,7 +43,7 @@ Note: Must be greater than zero.
 Maximum sum of `GasWanted` in a proposed block.
 
 ``` swift
-let maxGas: Int64
+public let maxGas: Int64
 ```
 
 Note: Must be greater than or equal to -1. Blocks that violate `maxGas` may be committed if there are Byzantine proposers.

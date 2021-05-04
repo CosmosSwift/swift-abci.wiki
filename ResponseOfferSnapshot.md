@@ -7,7 +7,7 @@ The application may also choose to reject a snapshot in the chunk response,
 in which case it should be prepared to accept further `OfferSnapshot` calls.
 
 ``` swift
-public struct ResponseOfferSnapshot
+public struct ResponseOfferSnapshot 
 ```
 
 Only `appHash` can be trusted, as it has been verified by the light client.
@@ -27,7 +27,7 @@ The application may also choose to reject a snapshot in the chunk response,
 in which case it should be prepared to accept further `OfferSnapshot` calls.
 
 ``` swift
-public init(result: Result = .unknown)
+public init(result: Result = .unknown) 
 ```
 
 Only `appHash` can be trusted, as it has been verified by the light client.
@@ -47,5 +47,5 @@ at the end of snapshot restoration.
 The result of the snapshot offer.
 
 ``` swift
-let result: Result
+public let result: Result
 ```

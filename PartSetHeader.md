@@ -1,7 +1,7 @@
 # PartSetHeader
 
 ``` swift
-public struct PartSetHeader: Codable
+public struct PartSetHeader: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct PartSetHeader: Codable
 ### `init(total:hash:)`
 
 ``` swift
-public init(total: UInt32 = 0, hash: Data = Data())
+public init(total: UInt32 = 0, hash: Data = Data()) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(total: UInt32 = 0, hash: Data = Data())
 ### `total`
 
 ``` swift
-let total: UInt32
+public let total: UInt32
 ```
 
 ### `hash`
 
 ``` swift
-let hash: Data
+public let hash: Data
 ```

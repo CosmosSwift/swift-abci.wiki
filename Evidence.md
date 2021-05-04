@@ -1,7 +1,7 @@
 # Evidence
 
 ``` swift
-public struct Evidence
+public struct Evidence 
 ```
 
 ## Initializers
@@ -9,7 +9,13 @@ public struct Evidence
 ### `init(type:validator:height:time:totalVotingPower:)`
 
 ``` swift
-public init(type: EvidenceType, validator: Validator, height: Int64, time: Date, totalVotingPower: Int64)
+public init(
+        type: EvidenceType,
+        validator: Validator,
+         height: Int64,
+        time: Date,
+        totalVotingPower: Int64
+    ) 
 ```
 
 ## Properties
@@ -17,29 +23,29 @@ public init(type: EvidenceType, validator: Validator, height: Int64, time: Date,
 ### `type`
 
 ``` swift
-let type: EvidenceType
+public let type: EvidenceType
 ```
 
 ### `validator`
 
 ``` swift
-let validator: Validator
+public let validator: Validator
 ```
 
 ### `height`
 
 ``` swift
-let height: Int64
+public let height: Int64
 ```
 
 ### `time`
 
 ``` swift
-let time: Date
+public let time: Date
 ```
 
 ### `totalVotingPower`
 
 ``` swift
-let totalVotingPower: Int64
+public let totalVotingPower: Int64
 ```

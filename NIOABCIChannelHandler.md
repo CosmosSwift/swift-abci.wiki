@@ -1,7 +1,7 @@
 # NIOABCIChannelHandler
 
 ``` swift
-public final class NIOABCIChannelHandler: ChannelInboundHandler
+public final class NIOABCIChannelHandler: ChannelInboundHandler 
 ```
 
 ## Inheritance
@@ -27,7 +27,7 @@ public typealias OutboundOut = ByteBuffer
 ### `init(application:logger:)`
 
 ``` swift
-public init(application: ABCIApplication, logger: Logger)
+public init(application: ABCIApplication, logger: Logger) 
 ```
 
 ## Methods
@@ -35,17 +35,17 @@ public init(application: ABCIApplication, logger: Logger)
 ### `channelRead(context:data:)`
 
 ``` swift
-public func channelRead(context: ChannelHandlerContext, data: NIOAny)
+public func channelRead(context: ChannelHandlerContext, data: NIOAny) 
 ```
 
 ### `errorCaught(context:error:)`
 
 ``` swift
-public func errorCaught(context: ChannelHandlerContext, error: Error)
+public func errorCaught(context: ChannelHandlerContext, error: Error) 
 ```
 
 ### `channelActive(context:)`
 
 ``` swift
-public func channelActive(context: ChannelHandlerContext)
+public func channelActive(context: ChannelHandlerContext) 
 ```

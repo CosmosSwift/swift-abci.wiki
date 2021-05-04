@@ -1,7 +1,7 @@
 # ProofOps
 
 ``` swift
-public struct ProofOps: Codable
+public struct ProofOps: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ProofOps: Codable
 ### `init(ops:)`
 
 ``` swift
-public init(ops: [ProofOp] = [])
+public init(ops: [ProofOp] = []) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(ops: [ProofOp] = [])
 ### `ops`
 
 ``` swift
-let ops: [ProofOp]
+public let ops: [ProofOp]
 ```

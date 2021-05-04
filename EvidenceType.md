@@ -1,7 +1,7 @@
 # EvidenceType
 
 ``` swift
-public enum EvidenceType
+public enum EvidenceType 
 ```
 
 ## Enumeration Cases

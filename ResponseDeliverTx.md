@@ -3,7 +3,7 @@
 Executes transactions in full.
 
 ``` swift
-public struct ResponseDeliverTx: Codable
+public struct ResponseDeliverTx: Codable 
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.
@@ -19,7 +19,16 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 Executes transactions in full.
 
 ``` swift
-public init(code: UInt32 = 0, data: Data = Data(), log: String = "", info: String = "", gasWanted: Int64 = 0, gasUsed: Int64 = 0, events: [Event] = [], codespace: String = "")
+public init(
+        code: UInt32 = 0,
+        data: Data = Data(),
+        log: String = "",
+        info: String = "",
+        gasWanted: Int64 = 0,
+        gasUsed: Int64 = 0,
+        events: [Event] = [],
+        codespace: String = ""
+    ) 
 ```
 
 Transactions where `ResponseCheckTx.code` is not zero will be rejected.
@@ -38,7 +47,7 @@ Transactions where `ResponseCheckTx.code` is not zero will be rejected.
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Properties
@@ -48,7 +57,7 @@ public init(from decoder: Decoder) throws
 Response code. Code `0` expresses success, anything else expresses failure.
 
 ``` swift
-let code: UInt32
+public let code: UInt32
 ```
 
 ### `data`
@@ -56,7 +65,7 @@ let code: UInt32
 Result bytes, if any.
 
 ``` swift
-let data: Data
+public let data: Data
 ```
 
 ### `log`
@@ -64,7 +73,7 @@ let data: Data
 The output of the application's logger. May be non-deterministic.
 
 ``` swift
-let log: String
+public let log: String
 ```
 
 ### `info`
@@ -72,7 +81,7 @@ let log: String
 Additional information. May be non-deterministic.
 
 ``` swift
-let info: String
+public let info: String
 ```
 
 ### `gasWanted`
@@ -80,7 +89,7 @@ let info: String
 Amount of gas required for the transaction.
 
 ``` swift
-let gasWanted: Int64
+public let gasWanted: Int64
 ```
 
 ### `gasUsed`
@@ -88,7 +97,7 @@ let gasWanted: Int64
 Amount of gas consumed by the transaction.
 
 ``` swift
-let gasUsed: Int64
+public let gasUsed: Int64
 ```
 
 ### `events`
@@ -96,7 +105,7 @@ let gasUsed: Int64
 Type and Key-Value events for indexing transactions (eg. by account).
 
 ``` swift
-let events: [Event]
+public let events: [Event]
 ```
 
 ### `codespace`
@@ -104,5 +113,5 @@ let events: [Event]
 Namespace for the `code`.
 
 ``` swift
-let codespace: String
+public let codespace: String
 ```

@@ -1,7 +1,7 @@
 # ProofOp
 
 ``` swift
-public struct ProofOp: Codable
+public struct ProofOp: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ProofOp: Codable
 ### `init(type:key:data:)`
 
 ``` swift
-public init(type: String, key: Data, data: Data)
+public init(type: String, key: Data, data: Data) 
 ```
 
 ## Properties
@@ -21,17 +21,17 @@ public init(type: String, key: Data, data: Data)
 ### `type`
 
 ``` swift
-let type: String
+public let type: String
 ```
 
 ### `key`
 
 ``` swift
-let key: Data
+public let key: Data
 ```
 
 ### `data`
 
 ``` swift
-let data: Data
+public let data: Data
 ```

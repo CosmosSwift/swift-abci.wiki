@@ -1,7 +1,7 @@
 # RequestDeliverTx
 
 ``` swift
-public struct RequestDeliverTx
+public struct RequestDeliverTx 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestDeliverTx
 ### `init(tx:)`
 
 ``` swift
-public init(tx: Data)
+public init(tx: Data) 
 ```
 
 ## Properties
@@ -19,5 +19,5 @@ public init(tx: Data)
 The request transaction bytes.
 
 ``` swift
-let tx: Data
+public let tx: Data
 ```

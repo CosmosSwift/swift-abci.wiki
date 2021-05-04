@@ -1,7 +1,7 @@
 # RequestQuery
 
 ``` swift
-public struct RequestQuery<Payload>
+public struct RequestQuery<Payload> 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestQuery<Payload>
 ### `init(path:data:height:prove:)`
 
 ``` swift
-public init(path: String, data: Payload, height: Int64? = nil, prove: Bool = false)
+public init(path: String, data: Payload, height: Int64? = nil, prove: Bool = false) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(path: String, data: Payload, height: Int64? = nil, prove: Bool = fal
 when not Data, the typed instance of the Payload\`.
 
 ``` swift
-let data: Payload
+public let data: Payload
 ```
 
 ### `path`
@@ -27,7 +27,7 @@ let data: Payload
 Path of the request, like an HTTP GET path. Can be used with or in lieu of `data`.
 
 ``` swift
-let path: String
+public let path: String
 ```
 
   - Apps MUST interpret `/store` as a query by key on the underlying store.
@@ -42,7 +42,7 @@ Note that this is the height of the block containing the application's Merkle ro
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-var height: Int64
+@StringBackedInt public var height: Int64
 ```
 
 ### `prove`
@@ -50,5 +50,5 @@ var height: Int64
 Return Merkle proof with response, if possible.
 
 ``` swift
-let prove: Bool
+public let prove: Bool
 ```

@@ -3,7 +3,7 @@
 Used during state sync to discover available snapshots on peers.
 
 ``` swift
-public struct ResponseListSnapshots
+public struct ResponseListSnapshots 
 ```
 
 ## Initializers
@@ -13,7 +13,7 @@ public struct ResponseListSnapshots
 Used during state sync to discover available snapshots on peers.
 
 ``` swift
-public init(snapshots: [Snapshot] = [])
+public init(snapshots: [Snapshot] = []) 
 ```
 
 #### Parameters
@@ -27,5 +27,5 @@ public init(snapshots: [Snapshot] = [])
 List of local state snapshots.
 
 ``` swift
-let snapshots: [Snapshot]
+public let snapshots: [Snapshot]
 ```

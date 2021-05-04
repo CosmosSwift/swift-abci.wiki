@@ -1,7 +1,7 @@
 # CheckTxType
 
 ``` swift
-public enum CheckTxType
+public enum CheckTxType 
 ```
 
 ## Enumeration Cases
@@ -21,5 +21,5 @@ case recheck
 ### `unrecognized`
 
 ``` swift
-case unrecognized(: Int)
+case unrecognized(Int)
 ```

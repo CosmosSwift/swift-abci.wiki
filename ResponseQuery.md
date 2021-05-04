@@ -3,7 +3,7 @@
 Queries data from the application at current or past height.
 
 ``` swift
-public struct ResponseQuery<Payload: Codable>: Codable
+public struct ResponseQuery<Payload: Codable>: Codable 
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -19,7 +19,17 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Queries data from the application at current or past height.
 
 ``` swift
-public init(code: UInt32 = 0, log: String = "", info: String = "", index: Int64 = 0, key: Data? = nil, value: Payload, proofOps: ProofOps = ProofOps(), height: Int64? = nil, codespace: String = "")
+public init(
+        code: UInt32 = 0,
+        log: String = "",
+        info: String = "",
+        index: Int64 = 0,
+        key: Data? = nil,
+        value: Payload,
+        proofOps: ProofOps = ProofOps(),
+        height: Int64? = nil,
+        codespace: String = ""
+    ) 
 ```
 
 A Merkle proof may be returned with a self-describing `type` property to support many types of Merkle trees and encoding formats.
@@ -43,7 +53,7 @@ A Merkle proof may be returned with a self-describing `type` property to support
 Response code. Code `0` expresses success, anything else expresses failure.
 
 ``` swift
-var code: UInt32
+public var code: UInt32
 ```
 
 ### `log`
@@ -51,7 +61,7 @@ var code: UInt32
 The output of the application's logger. May be non-deterministic.
 
 ``` swift
-var log: String
+public var log: String
 ```
 
 ### `info`
@@ -59,7 +69,7 @@ var log: String
 Additional information. May be non-deterministic.
 
 ``` swift
-var info: String
+public var info: String
 ```
 
 ### `index`
@@ -67,7 +77,7 @@ var info: String
 The index of the key in the tree.
 
 ``` swift
-var index: Int64
+@StringBackedInt public var index: Int64
 ```
 
 ### `key`
@@ -75,13 +85,13 @@ var index: Int64
 The key of the matching data.
 
 ``` swift
-var key: Data?
+public var key: Data?
 ```
 
 ### `value`
 
 ``` swift
-var value: Payload
+public var value: Payload
 ```
 
 ### `proofOps`
@@ -89,7 +99,7 @@ var value: Payload
 Serialized proof for the value data, if requested, to be verified against the `appHash` for the given `height`.
 
 ``` swift
-var proofOps: ProofOps
+public var proofOps: ProofOps
 ```
 
 ### `height`
@@ -98,7 +108,7 @@ The block height from which data was derived. Note that this is the height of th
 the state as it was after committing the block at `height - 1`.
 
 ``` swift
-var height: Int64
+@StringBackedInt public var height: Int64
 ```
 
 ### `codespace`
@@ -106,7 +116,7 @@ var height: Int64
 Namespace for the `code`.
 
 ``` swift
-var codespace: String
+public var codespace: String
 ```
 
 ## Methods
@@ -114,5 +124,5 @@ var codespace: String
 ### `mapPayload(_:)`
 
 ``` swift
-public func mapPayload<T: Codable>(_ f: (Payload) throws -> T) rethrows -> ResponseQuery<T>
+public func mapPayload<T: Codable>(_ f: (Payload) throws -> T) rethrows -> ResponseQuery<T> 
 ```

@@ -1,7 +1,7 @@
 # EvidenceParams
 
 ``` swift
-public struct EvidenceParams: Codable
+public struct EvidenceParams: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,10 @@ public struct EvidenceParams: Codable
 ### `init(maxAgeNumBlocks:maxAgeDuration:)`
 
 ``` swift
-public init(maxAgeNumBlocks: Int64 = 100_000, maxAgeDuration: TimeInterval = 172_800)
+public init(
+        maxAgeNumBlocks: Int64 = 100_000,
+        maxAgeDuration: TimeInterval = 172_800 // 48h
+    ) 
 ```
 
 ## Properties
@@ -21,11 +24,11 @@ public init(maxAgeNumBlocks: Int64 = 100_000, maxAgeDuration: TimeInterval = 172
 ### `maxAgeNumBlocks`
 
 ``` swift
-let maxAgeNumBlocks: Int64
+public let maxAgeNumBlocks: Int64
 ```
 
 ### `maxAgeDuration`
 
 ``` swift
-let maxAgeDuration: TimeInterval
+public let maxAgeDuration: TimeInterval
 ```

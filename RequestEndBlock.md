@@ -1,7 +1,7 @@
 # RequestEndBlock
 
 ``` swift
-public struct RequestEndBlock
+public struct RequestEndBlock 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestEndBlock
 ### `init(height:)`
 
 ``` swift
-public init(height: Int64)
+public init(height: Int64) 
 ```
 
 ## Properties
@@ -19,5 +19,5 @@ public init(height: Int64)
 Height of the block just executed.
 
 ``` swift
-let height: Int64
+public let height: Int64
 ```

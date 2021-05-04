@@ -1,7 +1,7 @@
 # ConsensusParams
 
 ``` swift
-public struct ConsensusParams: Codable
+public struct ConsensusParams: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,11 @@ public struct ConsensusParams: Codable
 ### `init(block:evidence:validator:)`
 
 ``` swift
-public init(block: BlockParams = BlockParams(), evidence: EvidenceParams = EvidenceParams(), validator: ValidatorParams = ValidatorParams())
+public init(
+        block: BlockParams = BlockParams(),
+        evidence: EvidenceParams = EvidenceParams(),
+        validator: ValidatorParams = ValidatorParams()
+    ) 
 ```
 
 ## Properties
@@ -21,17 +25,17 @@ public init(block: BlockParams = BlockParams(), evidence: EvidenceParams = Evide
 ### `block`
 
 ``` swift
-let block: BlockParams
+public let block: BlockParams
 ```
 
 ### `evidence`
 
 ``` swift
-let evidence: EvidenceParams
+public let evidence: EvidenceParams
 ```
 
 ### `validator`
 
 ``` swift
-let validator: ValidatorParams
+public let validator: ValidatorParams
 ```

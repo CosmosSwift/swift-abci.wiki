@@ -1,7 +1,7 @@
 # Version
 
 ``` swift
-public struct Version: Codable
+public struct Version: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Version: Codable
 ### `init(block:app:)`
 
 ``` swift
-public init(block: UInt64 = 0, app: UInt64 = 0)
+public init(block: UInt64 = 0, app: UInt64 = 0) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(block: UInt64 = 0, app: UInt64 = 0)
 ### `block`
 
 ``` swift
-let block: UInt64
+public let block: UInt64
 ```
 
 ### `app`
 
 ``` swift
-let app: UInt64
+public let app: UInt64
 ```

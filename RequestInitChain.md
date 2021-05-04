@@ -1,7 +1,7 @@
 # RequestInitChain
 
 ``` swift
-public struct RequestInitChain
+public struct RequestInitChain 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestInitChain
 ### `init(time:chainID:consensusParams:validators:appStateBytes:)`
 
 ``` swift
-public init(time: Date, chainID: String, consensusParams: ConsensusParams, validators: [ValidatorUpdate], appStateBytes: Data)
+public init(time: Date, chainID: String, consensusParams: ConsensusParams, validators: [ValidatorUpdate], appStateBytes: Data) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(time: Date, chainID: String, consensusParams: ConsensusParams, valid
 Genesis time.
 
 ``` swift
-let time: Date
+public let time: Date
 ```
 
 ### `chainID`
@@ -27,7 +27,7 @@ let time: Date
 ID of the blockchain.
 
 ``` swift
-let chainID: String
+public let chainID: String
 ```
 
 ### `consensusParams`
@@ -35,7 +35,7 @@ let chainID: String
 Initial consensus-critical parameters.
 
 ``` swift
-let consensusParams: ConsensusParams
+public let consensusParams: ConsensusParams
 ```
 
 ### `validators`
@@ -43,7 +43,7 @@ let consensusParams: ConsensusParams
 Initial genesis validators, sorted by voting power.
 
 ``` swift
-var validators: [ValidatorUpdate]
+public var validators: [ValidatorUpdate]
 ```
 
 ### `appStateBytes`
@@ -51,5 +51,5 @@ var validators: [ValidatorUpdate]
 Serialized initial application state.
 
 ``` swift
-let appStateBytes: Data
+public let appStateBytes: Data
 ```

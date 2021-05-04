@@ -1,7 +1,7 @@
 # ValidatorUpdate
 
 ``` swift
-public struct ValidatorUpdate
+public struct ValidatorUpdate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ValidatorUpdate
 ### `init(publicKey:power:)`
 
 ``` swift
-public init(publicKey: PublicKey, power: Int64)
+public init(publicKey: PublicKey, power: Int64) 
 ```
 
 ## Properties
@@ -21,19 +21,19 @@ public init(publicKey: PublicKey, power: Int64)
 ### `publicKey`
 
 ``` swift
-var publicKey: PublicKey
+public var publicKey: PublicKey
 ```
 
 ### `power`
 
 ``` swift
-var power: Int64
+public var power: Int64
 ```
 
-## Methods
+## Operators
 
-### `<(lhs:rhs:)`
+### `<`
 
 ``` swift
-public static func <(lhs: ValidatorUpdate, rhs: ValidatorUpdate) -> Bool
+public static func < (lhs: ValidatorUpdate, rhs: ValidatorUpdate) -> Bool 
 ```

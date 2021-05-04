@@ -1,7 +1,7 @@
 # EventAttribute
 
 ``` swift
-public struct EventAttribute: Codable
+public struct EventAttribute: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct EventAttribute: Codable
 ### `init(key:value:)`
 
 ``` swift
-public init(key: Data, value: Data)
+public init(key: Data, value: Data) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(key: Data, value: Data)
 ### `key`
 
 ``` swift
-let key: Data
+public let key: Data
 ```
 
 ### `value`
 
 ``` swift
-let value: Data
+public let value: Data
 ```

@@ -1,7 +1,7 @@
 # Store.Transaction
 
 ``` swift
-public final class Transaction
+public final class Transaction 
 ```
 
 ## Methods
@@ -9,5 +9,5 @@ public final class Transaction
 ### `put(key:value:)`
 
 ``` swift
-public func put(key: String, value: String)
+public func put(key: String, value: String) 
 ```

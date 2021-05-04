@@ -1,7 +1,7 @@
 # RequestBeginBlock
 
 ``` swift
-public struct RequestBeginBlock
+public struct RequestBeginBlock 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestBeginBlock
 ### `init(hash:header:lastCommitInfo:byzantineValidators:)`
 
 ``` swift
-public init(hash: Data, header: Header, lastCommitInfo: LastCommitInfo, byzantineValidators: [Evidence])
+public init(hash: Data, header: Header, lastCommitInfo: LastCommitInfo, byzantineValidators: [Evidence]) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(hash: Data, header: Header, lastCommitInfo: LastCommitInfo, byzantin
 The block's hash. This can be derived from the block header.
 
 ``` swift
-let hash: Data
+public let hash: Data
 ```
 
 ### `header`
@@ -27,7 +27,7 @@ let hash: Data
 The block header.
 
 ``` swift
-let header: Header
+public let header: Header
 ```
 
 ### `lastCommitInfo`
@@ -36,7 +36,7 @@ Info about the last commit, including the round, and the list of validators a
 and which ones signed the last block.
 
 ``` swift
-let lastCommitInfo: LastCommitInfo
+public let lastCommitInfo: LastCommitInfo
 ```
 
 ### `byzantineValidators`
@@ -44,5 +44,5 @@ let lastCommitInfo: LastCommitInfo
 List of evidence of validators that acted maliciously.
 
 ``` swift
-let byzantineValidators: [Evidence]
+public let byzantineValidators: [Evidence]
 ```

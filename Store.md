@@ -1,7 +1,7 @@
 # Store
 
 ``` swift
-public final class Store
+public final class Store 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public final class Store
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Methods
@@ -17,17 +17,17 @@ public init()
 ### `makeTransaction()`
 
 ``` swift
-public func makeTransaction() -> Transaction
+public func makeTransaction() -> Transaction 
 ```
 
 ### `get(key:)`
 
 ``` swift
-public func get(key: String) -> String?
+public func get(key: String) -> String? 
 ```
 
 ### `commit(transaction:)`
 
 ``` swift
-public func commit(transaction: Transaction)
+public func commit(transaction: Transaction) 
 ```

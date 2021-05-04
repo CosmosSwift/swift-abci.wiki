@@ -3,7 +3,21 @@
 ABCI apps should comply to the following protocol.
 
 ``` swift
-public protocol ABCIApplication
+public protocol ABCIApplication 
+```
+
+## Default Implementations
+
+### `echo(request:)`
+
+``` swift
+public func echo(request: RequestEcho) -> ResponseEcho 
+```
+
+### `flush()`
+
+``` swift
+public func flush() 
 ```
 
 ## Requirements

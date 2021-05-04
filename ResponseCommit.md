@@ -3,7 +3,7 @@
 Persists the application state.
 
 ``` swift
-public struct ResponseCommit
+public struct ResponseCommit 
 ```
 
 Optionally return a Merkle root hash of the applications state.
@@ -25,7 +25,10 @@ NOTICE:
 Persists the application state.
 
 ``` swift
-public init(data: Data = Data(), retainHeight: Int64 = 0)
+public init(
+        data: Data = Data(),
+        retainHeight: Int64 = 0
+    ) 
 ```
 
 Optionally return a Merkle root hash of the applications state.
@@ -52,7 +55,7 @@ NOTICE:
 The Merkle root hash of the application state.
 
 ``` swift
-let data: Data
+public let data: Data
 ```
 
 ### `retainHeight`
@@ -60,5 +63,5 @@ let data: Data
 Blocks below this height may be removed.
 
 ``` swift
-let retainHeight: Int64
+public let retainHeight: Int64
 ```

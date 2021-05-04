@@ -1,7 +1,7 @@
 # ResponseEndBlock
 
 ``` swift
-public struct ResponseEndBlock
+public struct ResponseEndBlock 
 ```
 
 ## Initializers
@@ -11,7 +11,11 @@ public struct ResponseEndBlock
 Signals the end of a block.
 
 ``` swift
-public init(updates: [ValidatorUpdate] = [], consensusUpdates: ConsensusParams = ConsensusParams(), events: [Event] = [])
+public init(
+        updates: [ValidatorUpdate] = [],
+        consensusUpdates: ConsensusParams = ConsensusParams(),
+        events: [Event] = []
+    ) 
 ```
 
 Called after all transactions, prior to `Commit`.
@@ -38,7 +42,7 @@ affects changes on the validator set of `H+2`:
 Changes to the validator set. Set voting power to `0` to remove a validator from the validator set.
 
 ``` swift
-let updates: [ValidatorUpdate]
+public let updates: [ValidatorUpdate]
 ```
 
 ### `consensusUpdates`
@@ -46,7 +50,7 @@ let updates: [ValidatorUpdate]
 Changes to consensus-critical time, size and other parameters.
 
 ``` swift
-let consensusUpdates: ConsensusParams
+public let consensusUpdates: ConsensusParams
 ```
 
 ### `events`
@@ -54,5 +58,5 @@ let consensusUpdates: ConsensusParams
 Type and Key-Value events for indexing.
 
 ``` swift
-let events: [Event]
+public let events: [Event]
 ```

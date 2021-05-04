@@ -1,7 +1,7 @@
 # Validator
 
 ``` swift
-public struct Validator
+public struct Validator 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct Validator
 ### `init(address:power:)`
 
 ``` swift
-public init(address: Data, power: Int64)
+public init(address: Data, power: Int64) 
 ```
 
 ## Properties
@@ -17,11 +17,11 @@ public init(address: Data, power: Int64)
 ### `address`
 
 ``` swift
-let address: Data
+public let address: Data
 ```
 
 ### `power`
 
 ``` swift
-let power: Int64
+public let power: Int64
 ```

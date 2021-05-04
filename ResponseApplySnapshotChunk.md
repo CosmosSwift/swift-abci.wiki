@@ -4,7 +4,7 @@ The application can choose to refetch chunks and/or ban P2P peers as appropriate
 Tendermint will not do this unless instructed by the application.
 
 ``` swift
-public struct ResponseApplySnapshotChunk
+public struct ResponseApplySnapshotChunk 
 ```
 
 The application may want to verify each chunk, e.g. by attaching chunk hashes in `Snapshot. metadata` and/or incrementally verifying contents against `appHash`.
@@ -26,7 +26,11 @@ The application can choose to refetch chunks and/or ban P2P peers as appropriate
 Tendermint will not do this unless instructed by the application.
 
 ``` swift
-public init(result: Result = .unknown, refetchChunks: [UInt32] = [], rejectSenders: [String] = [])
+public init(
+        result: Result = .unknown,
+        refetchChunks: [UInt32] = [],
+        rejectSenders: [String] = []
+    ) 
 ```
 
 The application may want to verify each chunk, e.g. by attaching chunk hashes in `Snapshot. metadata` and/or incrementally verifying contents against `appHash`.
@@ -53,7 +57,7 @@ to reset and accept it or abort as appropriate.
 The result of applying this chunk.
 
 ``` swift
-let result: Result
+public let result: Result
 ```
 
 ### `refetchChunks`
@@ -62,7 +66,7 @@ Refetch and reapply the given chunks, regardless of Result.
 Only the listed chunks will be refetched, and reapplied in sequential order.
 
 ``` swift
-let refetchChunks: [UInt32]
+public let refetchChunks: [UInt32]
 ```
 
 ### `rejectSenders`
@@ -72,5 +76,5 @@ Any chunks already applied will not be refetched unless explicitly requested,
 but queued chunks from these senders will be discarded, and new chunks or other snapshots rejected.
 
 ``` swift
-let rejectSenders: [String]
+public let rejectSenders: [String]
 ```

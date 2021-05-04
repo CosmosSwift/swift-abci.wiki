@@ -1,7 +1,7 @@
 # NIOABCIServer
 
 ``` swift
-public final class NIOABCIServer: ABCIServer
+public final class NIOABCIServer: ABCIServer 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public final class NIOABCIServer: ABCIServer
 Creates a new ABCI server
 
 ``` swift
-public init(application: ABCIApplication, logger: Logger)
+public init(application: ABCIApplication, logger: Logger) 
 ```
 
 ## Methods
@@ -25,7 +25,7 @@ public init(application: ABCIApplication, logger: Logger)
 Starts the server.
 
 ``` swift
-public func start(host: String, port: Int) throws
+public func start(host: String, port: Int) throws 
 ```
 
 #### Parameters
@@ -38,5 +38,5 @@ public func start(host: String, port: Int) throws
 Stop server
 
 ``` swift
-public func stop() throws
+public func stop() throws 
 ```

@@ -1,7 +1,7 @@
 # RequestInfo
 
 ``` swift
-public struct RequestInfo
+public struct RequestInfo 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestInfo
 ### `init(version:blockVersion:p2pVersion:)`
 
 ``` swift
-public init(version: String, blockVersion: UInt64, p2pVersion: UInt64)
+public init(version: String, blockVersion: UInt64, p2pVersion: UInt64) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(version: String, blockVersion: UInt64, p2pVersion: UInt64)
 The Tendermint software semantic version.
 
 ``` swift
-let version: String
+public let version: String
 ```
 
 ### `blockVersion`
@@ -27,7 +27,7 @@ let version: String
 The Tendermint Block Protocol version.
 
 ``` swift
-let blockVersion: UInt64
+public let blockVersion: UInt64
 ```
 
 ### `p2pVersion`
@@ -35,5 +35,5 @@ let blockVersion: UInt64
 The Tendermint P2P Protocol version
 
 ``` swift
-let p2pVersion: UInt64
+public let p2pVersion: UInt64
 ```

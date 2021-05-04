@@ -1,12 +1,21 @@
 # Types
 
+  - [NIOABCIChannelHandler](./NIOABCIChannelHandler)
+  - [NIOABCIServer](./NIOABCIServer)
+  - [Store](./Store)
+  - [Store.Transaction](./Store_Transaction)
+  - [KeyValueStoreApp](./KeyValueStoreApp)
+  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk_Result)
+  - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot_Result)
+  - [CheckTxType](./CheckTxType)
+  - [EvidenceType](./EvidenceType)
+  - [PublicKey](./PublicKey)
   - [RequestApplySnapshotChunk](./RequestApplySnapshotChunk):
     The application can choose to refetch chunks and/or ban P2P peers as appropriate.
     Tendermint will not do this unless instructed by the application.
   - [ResponseApplySnapshotChunk](./ResponseApplySnapshotChunk):
     The application can choose to refetch chunks and/or ban P2P peers as appropriate.
     Tendermint will not do this unless instructed by the application.
-  - [ResponseApplySnapshotChunk.Result](./ResponseApplySnapshotChunk_Result)
   - [RequestBeginBlock](./RequestBeginBlock)
   - [ResponseBeginBlock](./ResponseBeginBlock):
     Signals the beginning of a new block.
@@ -49,27 +58,23 @@
     Upon accepting, Tendermint will retrieve and apply snapshot chunks via `ApplySnapshotChunk`.
     The application may also choose to reject a snapshot in the chunk response,
     in which case it should be prepared to accept further `OfferSnapshot` calls.
-  - [ResponseOfferSnapshot.Result](./ResponseOfferSnapshot_Result)
   - [RequestQuery](./RequestQuery)
   - [ResponseQuery](./ResponseQuery):
     Queries data from the application at current or past height.
   - [IntToStringCoder](./IntToStringCoder)
   - [BlockID](./BlockID)
   - [BlockParams](./BlockParams)
-  - [CheckTxType](./CheckTxType)
   - [ConsensusParams](./ConsensusParams)
   - [Event](./Event)
   - [EventAttribute](./EventAttribute)
   - [Evidence](./Evidence)
   - [EvidenceParams](./EvidenceParams)
-  - [EvidenceType](./EvidenceType)
   - [Header](./Header)
   - [LastCommitInfo](./LastCommitInfo)
   - [PartSetHeader](./PartSetHeader)
   - [Proof](./Proof)
   - [ProofOp](./ProofOp)
   - [ProofOps](./ProofOps)
-  - [PublicKey](./PublicKey)
   - [Snapshot](./Snapshot):
     Used for state sync snapshots.
   - [Validator](./Validator)
@@ -77,12 +82,7 @@
   - [ValidatorUpdate](./ValidatorUpdate)
   - [Version](./Version)
   - [VoteInfo](./VoteInfo)
-  - [NIOABCIChannelHandler](./NIOABCIChannelHandler)
-  - [NIOABCIServer](./NIOABCIServer)
   - [ABCIProcessor](./ABCIProcessor)
-  - [Store](./Store)
-  - [Store.Transaction](./Store_Transaction)
-  - [KeyValueStoreApp](./KeyValueStoreApp)
 
 # Protocols
 
@@ -95,3 +95,10 @@
 
   - [StringBackedInt](./StringBackedInt)
   - [OptionalStringBackedInt](./OptionalStringBackedInt)
+
+# Extensions
+
+  - [Data](./Data)
+  - [String](./String)
+  - [SwiftProtobuf.Google\_Protobuf\_Duration](./SwiftProtobuf_Google_Protobuf_Duration)
+  - [TimeInterval](./TimeInterval)

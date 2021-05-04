@@ -3,7 +3,7 @@
 Echoes a string to test an abci client/server implementation.
 
 ``` swift
-public struct RequestEcho
+public struct RequestEcho 
 ```
 
 ## Initializers
@@ -11,7 +11,7 @@ public struct RequestEcho
 ### `init(message:)`
 
 ``` swift
-public init(message: String)
+public init(message: String) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(message: String)
 A string to echo back in the response.
 
 ``` swift
-let message: String
+public let message: String
 ```

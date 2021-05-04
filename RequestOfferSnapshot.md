@@ -1,7 +1,7 @@
 # RequestOfferSnapshot
 
 ``` swift
-public struct RequestOfferSnapshot
+public struct RequestOfferSnapshot 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestOfferSnapshot
 ### `init(snapshot:appHash:)`
 
 ``` swift
-public init(snapshot: Snapshot, appHash: Data)
+public init(snapshot: Snapshot, appHash: Data) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(snapshot: Snapshot, appHash: Data)
 The snapshot offered for restoration.
 
 ``` swift
-let snapshot: Snapshot
+public let snapshot: Snapshot
 ```
 
 ### `appHash`
@@ -27,5 +27,5 @@ let snapshot: Snapshot
 The light client-verified app hash for this height, from the blockchain.
 
 ``` swift
-let appHash: Data
+public let appHash: Data
 ```

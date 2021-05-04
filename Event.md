@@ -1,7 +1,7 @@
 # Event
 
 ``` swift
-public struct Event: Codable
+public struct Event: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Event: Codable
 ### `init(type:attributes:)`
 
 ``` swift
-public init(type: String, attributes: [EventAttribute])
+public init(type: String, attributes: [EventAttribute]) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(type: String, attributes: [EventAttribute])
 ### `type`
 
 ``` swift
-let type: String
+public let type: String
 ```
 
 ### `attributes`
 
 ``` swift
-let attributes: [EventAttribute]
+public let attributes: [EventAttribute]
 ```

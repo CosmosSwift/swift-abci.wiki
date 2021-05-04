@@ -3,7 +3,7 @@
 Used during state sync to retrieve snapshot chunks from peers.
 
 ``` swift
-public struct RequestLoadSnapshotChunk
+public struct RequestLoadSnapshotChunk 
 ```
 
 ## Initializers
@@ -11,7 +11,7 @@ public struct RequestLoadSnapshotChunk
 ### `init(height:format:chunk:)`
 
 ``` swift
-public init(height: UInt64, format: UInt32, chunk: UInt32)
+public init(height: UInt64, format: UInt32, chunk: UInt32) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(height: UInt64, format: UInt32, chunk: UInt32)
 The height of the snapshot the chunks belongs to.
 
 ``` swift
-let height: UInt64
+public let height: UInt64
 ```
 
 ### `format`
@@ -29,7 +29,7 @@ let height: UInt64
 The application-specific format of the snapshot the chunk belongs to.
 
 ``` swift
-let format: UInt32
+public let format: UInt32
 ```
 
 ### `chunk`
@@ -37,5 +37,5 @@ let format: UInt32
 The chunk index, starting from 0 for the initial chunk.
 
 ``` swift
-let chunk: UInt32
+public let chunk: UInt32
 ```

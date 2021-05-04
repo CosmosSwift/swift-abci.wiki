@@ -3,7 +3,7 @@
 Signals the beginning of a new block.
 
 ``` swift
-public struct ResponseBeginBlock
+public struct ResponseBeginBlock 
 ```
 
 NOTICE:
@@ -23,7 +23,7 @@ NOTICE:
 Signals the beginning of a new block.
 
 ``` swift
-public init(events: [Event] = [])
+public init(events: [Event] = []) 
 ```
 
 NOTICE:
@@ -47,5 +47,5 @@ NOTICE:
 Type and Key-Value events for indexing.
 
 ``` swift
-let events: [Event]
+public let events: [Event]
 ```

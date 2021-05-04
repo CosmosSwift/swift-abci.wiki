@@ -1,7 +1,7 @@
 # IntToStringCoder
 
 ``` swift
-public struct IntToStringCoder<Value: FixedWidthInteger & Codable>: StaticCoder
+public struct IntToStringCoder<Value: FixedWidthInteger & Codable>: StaticCoder 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct IntToStringCoder<Value: FixedWidthInteger & Codable>: StaticCoder
 ### `decode(from:)`
 
 ``` swift
-public static func decode(from decoder: Decoder) throws -> Value
+public static func decode(from decoder: Decoder) throws -> Value 
 ```
 
 ### `encode(value:to:)`
 
 ``` swift
-public static func encode(value: Value, to encoder: Encoder) throws
+public static func encode(value: Value, to encoder: Encoder) throws 
 ```

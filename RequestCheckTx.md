@@ -1,7 +1,7 @@
 # RequestCheckTx
 
 ``` swift
-public struct RequestCheckTx
+public struct RequestCheckTx 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct RequestCheckTx
 ### `init(tx:type:)`
 
 ``` swift
-public init(tx: Data, type: CheckTxType)
+public init(tx: Data, type: CheckTxType) 
 ```
 
 ## Properties
@@ -19,7 +19,7 @@ public init(tx: Data, type: CheckTxType)
 The request transaction bytes.
 
 ``` swift
-let tx: Data
+public let tx: Data
 ```
 
 ### `type`
@@ -29,5 +29,5 @@ The type of `CheckTx` request. At present there are two possible values.
 is initiating a normal recheck of a transaction.
 
 ``` swift
-let type: CheckTxType
+public let type: CheckTxType
 ```

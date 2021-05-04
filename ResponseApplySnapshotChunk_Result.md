@@ -1,7 +1,7 @@
 # ResponseApplySnapshotChunk.Result
 
 ``` swift
-public enum Result
+public enum Result 
 ```
 
 ## Enumeration Cases

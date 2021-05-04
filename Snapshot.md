@@ -3,7 +3,7 @@
 Used for state sync snapshots.
 
 ``` swift
-public struct Snapshot
+public struct Snapshot 
 ```
 
 A snapshot is considered identical across nodes only if all fields are equal (including `metadata`).
@@ -18,7 +18,13 @@ When sent across the network, a snapshot message can be at most 4 MB.
 Used for state sync snapshots.
 
 ``` swift
-public init(height: UInt64 = 0, format: UInt32 = 0, chunks: UInt32 = 0, hash: Data = Data(), metadata: Data = Data())
+public init(
+        height: UInt64 = 0,
+        format: UInt32 = 0,
+        chunks: UInt32 = 0,
+        hash: Data = Data(),
+        metadata: Data = Data()
+    ) 
 ```
 
 A snapshot is considered identical across nodes only if all fields are equal (including `metadata`).
@@ -41,7 +47,7 @@ When sent across the network, a snapshot message can be at most 4 MB.
 The height at which the snapshot was taken (after commit).
 
 ``` swift
-let height: UInt64
+public let height: UInt64
 ```
 
 ### `format`
@@ -49,7 +55,7 @@ let height: UInt64
 The application-specific snapshot format, allowing applications to version their snapshot data format and make backwards-incompatible changes. Tendermint does not interpret this.
 
 ``` swift
-let format: UInt32
+public let format: UInt32
 ```
 
 ### `chunks`
@@ -57,7 +63,7 @@ let format: UInt32
 The number of chunks in the snapshot. Must be at least 1 (even if empty).
 
 ``` swift
-let chunks: UInt32
+public let chunks: UInt32
 ```
 
 ### `hash`
@@ -65,7 +71,7 @@ let chunks: UInt32
 An arbitrary snapshot hash. Must be equal only for identical snapshots across nodes. Tendermint does not interpret the hash, it only compares them.
 
 ``` swift
-let hash: Data
+public let hash: Data
 ```
 
 ### `metadata`
@@ -73,5 +79,5 @@ let hash: Data
 Arbitrary application metadata, for example chunk hashes or other verification data.
 
 ``` swift
-let metadata: Data
+public let metadata: Data
 ```

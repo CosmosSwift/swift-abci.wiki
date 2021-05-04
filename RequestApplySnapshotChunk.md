@@ -4,7 +4,7 @@ The application can choose to refetch chunks and/or ban P2P peers as appropriate
 Tendermint will not do this unless instructed by the application.
 
 ``` swift
-public struct RequestApplySnapshotChunk
+public struct RequestApplySnapshotChunk 
 ```
 
 The application may want to verify each chunk, e.g. by attaching chunk hashes in `Snapshot. metadata` and/or incrementally verifying contents against `appHash`.
@@ -23,7 +23,7 @@ to reset and accept it or abort as appropriate.
 ### `init(index:chunk:sender:)`
 
 ``` swift
-public init(index: UInt32, chunk: Data, sender: String)
+public init(index: UInt32, chunk: Data, sender: String) 
 ```
 
 ## Properties
@@ -33,7 +33,7 @@ public init(index: UInt32, chunk: Data, sender: String)
 The chunk index, starting from 0. Tendermint applies chunks sequentially.
 
 ``` swift
-let index: UInt32
+public let index: UInt32
 ```
 
 ### `chunk`
@@ -41,7 +41,7 @@ let index: UInt32
 The binary chunk contents, as returned by `loadSnapshotChunk`.
 
 ``` swift
-let chunk: Data
+public let chunk: Data
 ```
 
 ### `sender`
@@ -49,5 +49,5 @@ let chunk: Data
 The P2P ID of the node who sent this chunk.
 
 ``` swift
-let sender: String
+public let sender: String
 ```

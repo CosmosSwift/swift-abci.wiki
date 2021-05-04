@@ -1,7 +1,7 @@
 # LastCommitInfo
 
 ``` swift
-public struct LastCommitInfo
+public struct LastCommitInfo 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct LastCommitInfo
 ### `init(round:votes:)`
 
 ``` swift
-public init(round: Int32, votes: [VoteInfo])
+public init(round: Int32, votes: [VoteInfo]) 
 ```
 
 ## Properties
@@ -17,11 +17,11 @@ public init(round: Int32, votes: [VoteInfo])
 ### `round`
 
 ``` swift
-let round: Int32
+public let round: Int32
 ```
 
 ### `votes`
 
 ``` swift
-let votes: [VoteInfo]
+public let votes: [VoteInfo]
 ```

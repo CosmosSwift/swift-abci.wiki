@@ -3,7 +3,7 @@
 Initializes the chain.
 
 ``` swift
-public struct ResponseInitChain
+public struct ResponseInitChain 
 ```
 
 This allows the app to decide if it wants to accept the initial validator set proposed by tendermint
@@ -25,7 +25,10 @@ NOTICE:
 Initializes the chain.
 
 ``` swift
-public init(consensusParams: ConsensusParams = ConsensusParams(), validators: [ValidatorUpdate] = [])
+public init(
+        consensusParams: ConsensusParams = ConsensusParams(),
+        validators: [ValidatorUpdate] = []
+    ) 
 ```
 
 This allows the app to decide if it wants to accept the initial validator set proposed by tendermint
@@ -52,7 +55,7 @@ NOTICE:
 Initial consensus-critical parameters.
 
 ``` swift
-let consensusParams: ConsensusParams
+public let consensusParams: ConsensusParams
 ```
 
 ### `validators`
@@ -60,5 +63,5 @@ let consensusParams: ConsensusParams
 Initial validator set.
 
 ``` swift
-var validators: [ValidatorUpdate]
+public var validators: [ValidatorUpdate]
 ```
